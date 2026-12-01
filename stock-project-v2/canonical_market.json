@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "source": "Stock Project V2 canonical daily market/technical layer",
   "policy": {
     "long_term_rating_thresholds": {
@@ -23,38 +23,42 @@
   "stocks": {
     "MU": {
       "ticker": "MU",
-      "as_of": "2026-11-27",
-      "price": 646.95,
-      "long_term_score": 66.1,
+      "as_of": "2026-11-30",
+      "price": 690.46,
+      "long_term_score": 66.5,
       "long_term_rating": "STRONG BUY",
-      "entry_score": 56.4,
+      "entry_score": 59.0,
       "entry_quality": "FAIR",
-      "composite_score": 66.1,
+      "composite_score": 67.1,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 40.33,
+        "rsi14": 44.44,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -4.91,
-        "adx14": 35.57,
-        "dist_20dma": -0.11186369797834461,
-        "dist_50dma": -0.27211217699913437,
-        "dist_200dma": -0.16789462096086805,
-        "sma20": 728.44,
-        "sma50": 888.8,
-        "sma200": 777.49,
+        "macd_hist": 0.51,
+        "adx14": 34.48,
+        "dist_20dma": -0.03932188004295101,
+        "dist_50dma": -0.21743253218603142,
+        "dist_200dma": -0.11351015748578708,
+        "sma20": 718.72,
+        "sma50": 882.3,
+        "sma200": 778.87,
         "trend": "MIXED"
       },
       "support": {
-        "key_support": 585.25,
+        "key_support": 666.88,
         "supports": [
+          {
+            "level": 666.88,
+            "source": "swing low"
+          },
           {
             "level": 585.25,
             "source": "swing low"
           },
           {
             "level": 548.13,
-            "source": "20D low + 60D low + swing low"
+            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -64,42 +68,103 @@
           "0.618": 818.01,
           "0.786": 699.32
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Moderately bullish",
-        "positive_pct": 60,
+        "positive_pct": 68,
         "counts": {
-          "bullish": 8,
+          "bullish": 9,
           "favorable": 4,
-          "bearish": 8,
-          "neutral": 2,
+          "bearish": 6,
+          "neutral": 3,
           "context": 2
+        }
+      }
+    },
+    "QTUM": {
+      "ticker": "QTUM",
+      "as_of": "2026-11-30",
+      "price": 123.77,
+      "long_term_score": 66.4,
+      "long_term_rating": "STRONG BUY",
+      "entry_score": 65.3,
+      "entry_quality": "GOOD",
+      "composite_score": 65.5,
+      "short_put_eligible": true,
+      "technical": {
+        "rsi14": 46.06,
+        "macd": null,
+        "macd_signal": null,
+        "macd_hist": 0.25,
+        "adx14": 33.99,
+        "dist_20dma": -0.0067012050885946195,
+        "dist_50dma": -0.10314380231494513,
+        "dist_200dma": -0.10387236530869093,
+        "sma20": 124.61,
+        "sma50": 138.0,
+        "sma200": 138.12,
+        "trend": "BEARISH"
+      },
+      "support": {
+        "key_support": 122.18,
+        "supports": [
+          {
+            "level": 122.18,
+            "source": "6M Fib 0.786"
+          },
+          {
+            "level": 119.01,
+            "source": "swing low"
+          },
+          {
+            "level": 110.69,
+            "source": "swing low"
+          }
+        ],
+        "fib_6m": {
+          "0.236": 155.09,
+          "0.382": 146.35,
+          "0.500": 139.29,
+          "0.618": 132.23,
+          "0.786": 122.18
+        },
+        "series_as_of": "2026-11-30"
+      },
+      "diagnostic_sentiment": {
+        "label": "Bearish",
+        "positive_pct": 25,
+        "counts": {
+          "bullish": 2,
+          "favorable": 0,
+          "bearish": 6,
+          "neutral": 2,
+          "context": 14
         }
       }
     },
     "NVDA": {
       "ticker": "NVDA",
-      "as_of": "2026-11-27",
-      "price": 150.49,
+      "as_of": "2026-11-30",
+      "price": 152.55,
       "long_term_score": 68.5,
       "long_term_rating": "STRONG BUY",
-      "entry_score": 51.2,
+      "entry_score": 47.1,
       "entry_quality": "WAIT",
-      "composite_score": 64.5,
+      "composite_score": 63.2,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 38.12,
+        "rsi14": 39.32,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.09,
-        "adx14": 47.25,
-        "dist_20dma": -0.1112042717002919,
-        "dist_50dma": -0.2560216603359883,
-        "dist_200dma": -0.2565643044717614,
-        "sma20": 169.32,
-        "sma50": 202.28,
-        "sma200": 202.43,
+        "macd_hist": 0.56,
+        "adx14": 46.52,
+        "dist_20dma": -0.08496260814401024,
+        "dist_50dma": -0.24060273017647216,
+        "dist_200dma": -0.24575514850281455,
+        "sma20": 166.71,
+        "sma50": 200.88,
+        "sma200": 202.26,
         "trend": "BEARISH"
       },
       "support": {
@@ -125,54 +190,58 @@
           "0.618": 169.91,
           "0.786": 149.94
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 50,
+        "label": "Moderately bullish",
+        "positive_pct": 58,
         "counts": {
-          "bullish": 7,
+          "bullish": 8,
           "favorable": 3,
-          "bearish": 10,
-          "neutral": 2,
+          "bearish": 8,
+          "neutral": 3,
           "context": 2
         }
       }
     },
     "AVGO": {
       "ticker": "AVGO",
-      "as_of": "2026-11-27",
-      "price": 312.34,
-      "long_term_score": 65.5,
+      "as_of": "2026-11-30",
+      "price": 324.3,
+      "long_term_score": 65.6,
       "long_term_rating": "STRONG BUY",
-      "entry_score": 60.5,
+      "entry_score": 62.3,
       "entry_quality": "FAIR",
-      "composite_score": 62.5,
+      "composite_score": 63.1,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 44.74,
+        "rsi14": 48.62,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -2.69,
-        "adx14": 19.25,
-        "dist_20dma": -0.04000689222944509,
-        "dist_50dma": -0.08091827989543221,
-        "dist_200dma": -0.14729267686695358,
-        "sma20": 325.36,
-        "sma50": 339.84,
-        "sma200": 366.29,
+        "macd_hist": -1.49,
+        "adx14": 18.4,
+        "dist_20dma": -0.0029745086427606093,
+        "dist_50dma": -0.04388745989989362,
+        "dist_200dma": -0.11458007347968491,
+        "sma20": 325.27,
+        "sma50": 339.19,
+        "sma200": 366.27,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 289.77,
+        "key_support": 324.08,
         "supports": [
+          {
+            "level": 324.08,
+            "source": "6M Fib 0.786 + swing low"
+          },
           {
             "level": 289.77,
             "source": "swing low"
           },
           {
             "level": 278.0,
-            "source": "20D low + 60D low + swing low"
+            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -182,7 +251,7 @@
           "0.618": 360.25,
           "0.786": 324.08
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Moderately bullish",
@@ -198,37 +267,37 @@
     },
     "META": {
       "ticker": "META",
-      "as_of": "2026-11-27",
-      "price": 628.96,
+      "as_of": "2026-11-30",
+      "price": 633.47,
       "long_term_score": 54.5,
       "long_term_rating": "HOLD",
-      "entry_score": 69.6,
+      "entry_score": 67.8,
       "entry_quality": "GOOD",
-      "composite_score": 60.2,
+      "composite_score": 59.6,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 50.34,
+        "rsi14": 51.4,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 2.19,
-        "adx14": 26.54,
-        "dist_20dma": 0.021885033839412094,
-        "dist_50dma": -0.06312646754114837,
-        "dist_200dma": 0.0036577455482862398,
-        "sma20": 615.49,
-        "sma50": 671.34,
-        "sma200": 626.67,
+        "macd_hist": 4.07,
+        "adx14": 25.81,
+        "dist_20dma": 0.02766966551335548,
+        "dist_50dma": -0.05551512657740354,
+        "dist_200dma": 0.01097280403105505,
+        "sma20": 616.41,
+        "sma50": 670.7,
+        "sma200": 626.59,
         "trend": "MIXED"
       },
       "support": {
-        "key_support": 626.67,
+        "key_support": 626.59,
         "supports": [
           {
-            "level": 626.67,
+            "level": 626.59,
             "source": "200DMA + 6M Fib 0.618 + swing low"
           },
           {
-            "level": 615.49,
+            "level": 616.41,
             "source": "20DMA + swing low"
           },
           {
@@ -243,7 +312,7 @@
           "0.618": 621.77,
           "0.786": 578.81
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Bullish",
@@ -259,26 +328,26 @@
     },
     "MRVL": {
       "ticker": "MRVL",
-      "as_of": "2026-11-27",
-      "price": 140.54,
-      "long_term_score": 61.5,
+      "as_of": "2026-11-30",
+      "price": 144.93,
+      "long_term_score": 61.7,
       "long_term_rating": "BUY",
       "entry_score": 57.1,
       "entry_quality": "FAIR",
-      "composite_score": 58.5,
+      "composite_score": 58.6,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 39.48,
+        "rsi14": 41.42,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 1.24,
-        "adx14": 33.93,
-        "dist_20dma": -0.06973362047901488,
-        "dist_50dma": -0.34016117267702506,
-        "dist_200dma": -0.2589145929653638,
-        "sma20": 151.07,
-        "sma50": 212.99,
-        "sma200": 189.64,
+        "macd_hist": 2.3,
+        "adx14": 33.19,
+        "dist_20dma": -0.02405031103828259,
+        "dist_50dma": -0.3131477349703877,
+        "dist_200dma": -0.23710869502003684,
+        "sma20": 148.5,
+        "sma50": 211.01,
+        "sma200": 189.97,
         "trend": "MIXED"
       },
       "support": {
@@ -300,54 +369,58 @@
           "0.618": 198.76,
           "0.786": 163.15
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Mixed / neutral",
         "positive_pct": 47,
         "counts": {
           "bullish": 6,
-          "favorable": 2,
-          "bearish": 9,
-          "neutral": 5,
+          "favorable": 1,
+          "bearish": 8,
+          "neutral": 7,
           "context": 2
         }
       }
     },
     "VST": {
       "ticker": "VST",
-      "as_of": "2026-11-27",
-      "price": 122.65,
-      "long_term_score": 50.9,
+      "as_of": "2026-11-30",
+      "price": 126.87,
+      "long_term_score": 50.8,
       "long_term_rating": "HOLD",
-      "entry_score": 60.6,
+      "entry_score": 60.4,
       "entry_quality": "FAIR",
-      "composite_score": 58.5,
+      "composite_score": 58.2,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 42.64,
+        "rsi14": 46.76,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.21,
-        "adx14": 21.99,
-        "dist_20dma": -0.037083834535802995,
-        "dist_50dma": -0.11862140496479989,
-        "dist_200dma": -0.1839095431354021,
-        "sma20": 127.37,
-        "sma50": 139.16,
-        "sma200": 150.29,
+        "macd_hist": 0.27,
+        "adx14": 21.89,
+        "dist_20dma": 0.0005639109863073699,
+        "dist_50dma": -0.08651435173464084,
+        "dist_200dma": -0.1548318492127687,
+        "sma20": 126.8,
+        "sma50": 138.89,
+        "sma200": 150.11,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 115.51,
+        "key_support": 126.8,
         "supports": [
+          {
+            "level": 126.8,
+            "source": "20DMA"
+          },
+          {
+            "level": 123.77,
+            "source": "6M Fib 0.786"
+          },
           {
             "level": 115.51,
             "source": "swing low"
-          },
-          {
-            "level": 110.89,
-            "source": "20D low + 60D low + swing low"
           }
         ],
         "fib_6m": {
@@ -357,111 +430,58 @@
           "0.618": 133.88,
           "0.786": 123.77
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 53,
+        "label": "Bullish",
+        "positive_pct": 71,
         "counts": {
-          "bullish": 6,
+          "bullish": 9,
           "favorable": 3,
-          "bearish": 8,
+          "bearish": 5,
           "neutral": 5,
           "context": 2
         }
       }
     },
-    "QTUM": {
-      "ticker": "QTUM",
-      "as_of": "2026-11-27",
-      "price": 120.25,
-      "long_term_score": 61.7,
-      "long_term_rating": "BUY",
-      "entry_score": 56.1,
-      "entry_quality": "FAIR",
-      "composite_score": 58.4,
-      "short_put_eligible": true,
-      "technical": {
-        "rsi14": 42.19,
-        "macd": null,
-        "macd_signal": null,
-        "macd_hist": -0.29,
-        "adx14": 35.04,
-        "dist_20dma": -0.038830454828248206,
-        "dist_50dma": -0.13161711414826804,
-        "dist_200dma": -0.12908211531700087,
-        "sma20": 125.11,
-        "sma50": 138.48,
-        "sma200": 138.07,
-        "trend": "MIXED"
-      },
-      "support": {
-        "key_support": 119.01,
-        "supports": [
-          {
-            "level": 119.01,
-            "source": "swing low"
-          },
-          {
-            "level": 110.69,
-            "source": "swing low + 20D low + 60D low"
-          }
-        ],
-        "fib_6m": {
-          "0.236": 155.09,
-          "0.382": 146.35,
-          "0.500": 139.29,
-          "0.618": 132.23,
-          "0.786": 122.18
-        },
-        "series_as_of": "2026-11-27"
-      },
-      "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 11,
-        "counts": {
-          "bullish": 1,
-          "favorable": 0,
-          "bearish": 8,
-          "neutral": 1,
-          "context": 14
-        }
-      }
-    },
     "AXTI": {
       "ticker": "AXTI",
-      "as_of": "2026-11-27",
-      "price": 36.37,
-      "long_term_score": 59.9,
+      "as_of": "2026-11-30",
+      "price": 37.96,
+      "long_term_score": 59.8,
       "long_term_rating": "BUY",
-      "entry_score": 53.3,
+      "entry_score": 51.4,
       "entry_quality": "WAIT",
-      "composite_score": 56.8,
+      "composite_score": 56.2,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 42.5,
+        "rsi14": 44.25,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 0.21,
-        "adx14": 23.1,
-        "dist_20dma": -0.09768656937568021,
-        "dist_50dma": -0.3649225114369927,
-        "dist_200dma": -0.45430090439021376,
-        "sma20": 40.31,
-        "sma50": 57.27,
-        "sma200": 66.65,
+        "macd_hist": 0.6,
+        "adx14": 21.91,
+        "dist_20dma": -0.03783033151517479,
+        "dist_50dma": -0.32965078981478935,
+        "dist_200dma": -0.4310065601415016,
+        "sma20": 39.45,
+        "sma50": 56.63,
+        "sma200": 66.71,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 29.97,
+        "key_support": 36.56,
         "supports": [
+          {
+            "level": 36.56,
+            "source": "swing low"
+          },
           {
             "level": 29.97,
             "source": "swing low"
           },
           {
             "level": 27.61,
-            "source": "20D low + 60D low + swing low"
+            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -471,7 +491,7 @@
           "0.618": 64.13,
           "0.786": 48.07
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Mixed / neutral",
@@ -487,26 +507,26 @@
     },
     "LITE": {
       "ticker": "LITE",
-      "as_of": "2026-11-27",
-      "price": 514.63,
-      "long_term_score": 59.2,
+      "as_of": "2026-11-30",
+      "price": 550.74,
+      "long_term_score": 58.9,
       "long_term_rating": "BUY",
-      "entry_score": 47.7,
+      "entry_score": 49.6,
       "entry_quality": "WAIT",
-      "composite_score": 54.8,
+      "composite_score": 55.0,
       "short_put_eligible": true,
       "technical": {
-        "rsi14": 39.33,
+        "rsi14": 43.01,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 1.56,
-        "adx14": 25.88,
-        "dist_20dma": -0.11322672447558546,
-        "dist_50dma": -0.354104935018806,
-        "dist_200dma": -0.3684207500928318,
-        "sma20": 580.34,
-        "sma50": 796.77,
-        "sma200": 814.83,
+        "macd_hist": 6.78,
+        "adx14": 25.24,
+        "dist_20dma": -0.02668944877290924,
+        "dist_50dma": -0.30212482328974033,
+        "dist_200dma": -0.3239690680450995,
+        "sma20": 565.84,
+        "sma50": 789.17,
+        "sma200": 814.67,
         "trend": "BEARISH"
       },
       "support": {
@@ -532,108 +552,51 @@
           "0.618": 702.52,
           "0.786": 582.77
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 53,
+        "label": "Moderately bullish",
+        "positive_pct": 56,
         "counts": {
           "bullish": 7,
           "favorable": 2,
-          "bearish": 8,
-          "neutral": 5,
-          "context": 2
-        }
-      }
-    },
-    "PANW": {
-      "ticker": "PANW",
-      "as_of": "2026-11-27",
-      "price": 366.76,
-      "long_term_score": 50.4,
-      "long_term_rating": "HOLD",
-      "entry_score": 75.5,
-      "entry_quality": "EXCELLENT",
-      "composite_score": 54.8,
-      "short_put_eligible": false,
-      "technical": {
-        "rsi14": 55.98,
-        "macd": null,
-        "macd_signal": null,
-        "macd_hist": 5.33,
-        "adx14": 15.71,
-        "dist_20dma": 0.08178740382579064,
-        "dist_50dma": 0.002040386710204789,
-        "dist_200dma": 0.2857487001401504,
-        "sma20": 339.03,
-        "sma50": 366.01,
-        "sma200": 285.25,
-        "trend": "BULLISH"
-      },
-      "support": {
-        "key_support": 367.27,
-        "supports": [
-          {
-            "level": 367.27,
-            "source": "swing low + 50DMA + 6M Fib 0.382"
-          },
-          {
-            "level": 356.0,
-            "source": "swing low"
-          },
-          {
-            "level": 341.74,
-            "source": "6M Fib 0.500"
-          }
-        ],
-        "fib_6m": {
-          "0.236": 389.57,
-          "0.382": 363.12,
-          "0.500": 341.74,
-          "0.618": 320.36,
-          "0.786": 289.92
-        },
-        "series_as_of": "2026-11-27"
-      },
-      "diagnostic_sentiment": {
-        "label": "Bullish",
-        "positive_pct": 76,
-        "counts": {
-          "bullish": 12,
-          "favorable": 1,
-          "bearish": 4,
-          "neutral": 5,
+          "bearish": 7,
+          "neutral": 6,
           "context": 2
         }
       }
     },
     "DRAM": {
       "ticker": "DRAM",
-      "as_of": "2026-11-27",
-      "price": 37.57,
-      "long_term_score": 51.7,
+      "as_of": "2026-11-30",
+      "price": 40.93,
+      "long_term_score": 54.0,
       "long_term_rating": "HOLD",
-      "entry_score": 52.6,
+      "entry_score": 53.1,
       "entry_quality": "WAIT",
-      "composite_score": 52.8,
+      "composite_score": 54.7,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 42.34,
+        "rsi14": 47.79,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.04,
-        "adx14": 32.62,
-        "dist_20dma": -0.07660924144191039,
-        "dist_50dma": -0.24245174651264356,
+        "macd_hist": 0.34,
+        "adx14": 31.13,
+        "dist_20dma": 0.014801782979647182,
+        "dist_50dma": -0.1684376013581459,
         "dist_200dma": null,
-        "sma20": 40.69,
-        "sma50": 49.59,
+        "sma20": 40.33,
+        "sma50": 49.22,
         "sma200": null,
         "trend": "MIXED"
       },
       "support": {
-        "key_support": 37.05,
+        "key_support": 40.33,
         "supports": [
+          {
+            "level": 40.33,
+            "source": "20DMA"
+          },
           {
             "level": 37.05,
             "source": "swing low"
@@ -641,10 +604,6 @@
           {
             "level": 33.32,
             "source": "swing low"
-          },
-          {
-            "level": 31.92,
-            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -654,54 +613,119 @@
           "0.618": 50.8,
           "0.786": 42.5
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 0,
+        "label": "Moderately bearish",
+        "positive_pct": 43,
         "counts": {
-          "bullish": 0,
+          "bullish": 3,
           "favorable": 0,
-          "bearish": 7,
+          "bearish": 4,
           "neutral": 1,
           "context": 16
         }
       }
     },
-    "GEV": {
-      "ticker": "GEV",
-      "as_of": "2026-11-27",
-      "price": 735.31,
-      "long_term_score": 48.4,
+    "PANW": {
+      "ticker": "PANW",
+      "as_of": "2026-11-30",
+      "price": 403.96,
+      "long_term_score": 49.7,
       "long_term_rating": "HOLD",
-      "entry_score": 55.6,
-      "entry_quality": "FAIR",
-      "composite_score": 52.8,
+      "entry_score": 73.1,
+      "entry_quality": "GOOD",
+      "composite_score": 53.6,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 40.51,
+        "rsi14": 65.2,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -2.6,
-        "adx14": 29.91,
-        "dist_20dma": -0.06751574229874957,
-        "dist_50dma": -0.16423216215184422,
-        "dist_200dma": -0.22584043880045024,
-        "sma20": 788.55,
-        "sma50": 879.8,
-        "sma200": 949.82,
+        "macd_hist": 7.98,
+        "adx14": 16.49,
+        "dist_20dma": 0.18485577283380872,
+        "dist_50dma": 0.10124613959345341,
+        "dist_200dma": 0.41019958496767495,
+        "sma20": 340.94,
+        "sma50": 366.82,
+        "sma200": 286.46,
+        "trend": "BULLISH"
+      },
+      "support": {
+        "key_support": 395.8,
+        "supports": [
+          {
+            "level": 395.8,
+            "source": "swing low + 6M Fib 0.236"
+          },
+          {
+            "level": 367.27,
+            "source": "swing low + 50DMA + 6M Fib 0.382"
+          },
+          {
+            "level": 356.0,
+            "source": "swing low"
+          }
+        ],
+        "fib_6m": {
+          "0.236": 389.57,
+          "0.382": 363.12,
+          "0.500": 341.74,
+          "0.618": 320.36,
+          "0.786": 289.92
+        },
+        "series_as_of": "2026-11-30"
+      },
+      "diagnostic_sentiment": {
+        "label": "Bullish",
+        "positive_pct": 78,
+        "counts": {
+          "bullish": 13,
+          "favorable": 1,
+          "bearish": 4,
+          "neutral": 4,
+          "context": 2
+        }
+      }
+    },
+    "GEV": {
+      "ticker": "GEV",
+      "as_of": "2026-11-30",
+      "price": 776.26,
+      "long_term_score": 48.5,
+      "long_term_rating": "HOLD",
+      "entry_score": 57.2,
+      "entry_quality": "FAIR",
+      "composite_score": 53.3,
+      "short_put_eligible": false,
+      "technical": {
+        "rsi14": 46.52,
+        "macd": null,
+        "macd_signal": null,
+        "macd_hist": 1.74,
+        "adx14": 29.53,
+        "dist_20dma": -0.0104643950185207,
+        "dist_50dma": -0.11439559731450455,
+        "dist_200dma": -0.1825594142981789,
+        "sma20": 784.47,
+        "sma50": 876.53,
+        "sma200": 949.62,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 691.72,
+        "key_support": 753.03,
         "supports": [
+          {
+            "level": 753.03,
+            "source": "swing low"
+          },
           {
             "level": 691.72,
             "source": "swing low"
           },
           {
             "level": 671.79,
-            "source": "20D low + 60D low + swing low"
+            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -711,47 +735,51 @@
           "0.618": 871.75,
           "0.786": 783.81
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 47,
+        "label": "Moderately bullish",
+        "positive_pct": 69,
         "counts": {
-          "bullish": 6,
+          "bullish": 9,
           "favorable": 2,
-          "bearish": 9,
-          "neutral": 5,
+          "bearish": 5,
+          "neutral": 6,
           "context": 2
         }
       }
     },
     "SPCX": {
       "ticker": "SPCX",
-      "as_of": "2026-11-27",
-      "price": 133.59,
+      "as_of": "2026-11-30",
+      "price": 137.92,
       "long_term_score": 53.8,
       "long_term_rating": "HOLD",
-      "entry_score": 58.1,
+      "entry_score": 57.4,
       "entry_quality": "FAIR",
-      "composite_score": 50.6,
+      "composite_score": 50.4,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 46.01,
+        "rsi14": 49.55,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.51,
-        "adx14": 17.28,
-        "dist_20dma": -0.01740994308585142,
-        "dist_50dma": -0.08606545054684811,
+        "macd_hist": 0.07,
+        "adx14": 17.12,
+        "dist_20dma": 0.013245945432798223,
+        "dist_50dma": -0.05452911643627856,
         "dist_200dma": null,
-        "sma20": 135.96,
-        "sma50": 146.17,
+        "sma20": 136.12,
+        "sma50": 145.87,
         "sma200": null,
         "trend": "MIXED"
       },
       "support": {
-        "key_support": 130.68,
+        "key_support": 136.12,
         "supports": [
+          {
+            "level": 136.12,
+            "source": "20DMA + swing low"
+          },
           {
             "level": 130.68,
             "source": "6M Fib 0.786"
@@ -759,10 +787,6 @@
           {
             "level": 120.39,
             "source": "swing low"
-          },
-          {
-            "level": 112.93,
-            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -772,119 +796,58 @@
           "0.618": 150.98,
           "0.786": 130.68
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 50,
+        "label": "Moderately bullish",
+        "positive_pct": 67,
         "counts": {
-          "bullish": 5,
+          "bullish": 7,
           "favorable": 1,
-          "bearish": 6,
+          "bearish": 4,
           "neutral": 5,
           "context": 7
         }
       }
     },
-    "AMZN": {
-      "ticker": "AMZN",
-      "as_of": "2026-11-27",
-      "price": 254.12,
-      "long_term_score": 42.9,
-      "long_term_rating": "AVOID",
-      "entry_score": 60.0,
-      "entry_quality": "FAIR",
-      "composite_score": 49.2,
-      "short_put_eligible": false,
-      "technical": {
-        "rsi14": 48.64,
-        "macd": null,
-        "macd_signal": null,
-        "macd_hist": -1.54,
-        "adx14": 9.94,
-        "dist_20dma": -0.01390744505620034,
-        "dist_50dma": -0.004132095175400363,
-        "dist_200dma": 0.032876691804492264,
-        "sma20": 257.7,
-        "sma50": 255.17,
-        "sma200": 246.03,
-        "trend": "MIXED"
-      },
-      "support": {
-        "key_support": 254.0,
-        "supports": [
-          {
-            "level": 254.0,
-            "source": "swing low"
-          },
-          {
-            "level": 249.1,
-            "source": "6M Fib 0.618 + swing low + 200DMA"
-          },
-          {
-            "level": 245.31,
-            "source": "swing low"
-          }
-        ],
-        "fib_6m": {
-          "0.236": 272.65,
-          "0.382": 263.65,
-          "0.500": 256.38,
-          "0.618": 249.1,
-          "0.786": 238.74
-        },
-        "series_as_of": "2026-11-27"
-      },
-      "diagnostic_sentiment": {
-        "label": "Moderately bullish",
-        "positive_pct": 56,
-        "counts": {
-          "bullish": 6,
-          "favorable": 3,
-          "bearish": 7,
-          "neutral": 6,
-          "context": 2
-        }
-      }
-    },
     "CRWD": {
       "ticker": "CRWD",
-      "as_of": "2026-11-27",
-      "price": 217.2,
-      "long_term_score": 46.4,
+      "as_of": "2026-11-30",
+      "price": 235.24,
+      "long_term_score": 46.0,
       "long_term_rating": "HOLD",
-      "entry_score": 67.5,
+      "entry_score": 70.5,
       "entry_quality": "GOOD",
-      "composite_score": 48.7,
+      "composite_score": 49.4,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 43.06,
+        "rsi14": 52.12,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -1.44,
-        "adx14": 20.01,
-        "dist_20dma": -0.045474031478540455,
-        "dist_50dma": -0.1122838450780469,
-        "dist_200dma": 0.21760893861213315,
-        "sma20": 227.55,
-        "sma50": 244.67,
-        "sma200": 178.38,
+        "macd_hist": 0.11,
+        "adx14": 18.99,
+        "dist_20dma": 0.03726831127774988,
+        "dist_50dma": -0.038363248931893246,
+        "dist_200dma": 0.313865775690378,
+        "sma20": 226.79,
+        "sma50": 244.62,
+        "sma200": 179.04,
         "trend": "MIXED"
       },
       "support": {
-        "key_support": 213.65,
+        "key_support": 230.85,
         "supports": [
+          {
+            "level": 230.85,
+            "source": "swing low + 20DMA"
+          },
+          {
+            "level": 221.36,
+            "source": "swing low + 6M Fib 0.500"
+          },
           {
             "level": 213.65,
             "source": "swing low"
-          },
-          {
-            "level": 205.07,
-            "source": "6M Fib 0.618 + swing low"
-          },
-          {
-            "level": 194.7,
-            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -894,41 +857,102 @@
           "0.618": 205.07,
           "0.786": 182.8
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Mixed / neutral",
-        "positive_pct": 50,
+        "label": "Moderately bullish",
+        "positive_pct": 67,
+        "counts": {
+          "bullish": 11,
+          "favorable": 1,
+          "bearish": 6,
+          "neutral": 4,
+          "context": 2
+        }
+      }
+    },
+    "AMZN": {
+      "ticker": "AMZN",
+      "as_of": "2026-11-30",
+      "price": 258.74,
+      "long_term_score": 42.9,
+      "long_term_rating": "AVOID",
+      "entry_score": 58.2,
+      "entry_quality": "FAIR",
+      "composite_score": 48.7,
+      "short_put_eligible": false,
+      "technical": {
+        "rsi14": 51.5,
+        "macd": null,
+        "macd_signal": null,
+        "macd_hist": -0.94,
+        "adx14": 9.32,
+        "dist_20dma": 0.0004504296781944195,
+        "dist_50dma": 0.013573560057557943,
+        "dist_200dma": 0.05039232575684993,
+        "sma20": 258.62,
+        "sma50": 255.27,
+        "sma200": 246.33,
+        "trend": "BULLISH"
+      },
+      "support": {
+        "key_support": 258.62,
+        "supports": [
+          {
+            "level": 258.62,
+            "source": "20DMA + 6M Fib 0.500 + 50DMA"
+          },
+          {
+            "level": 254.0,
+            "source": "swing low"
+          },
+          {
+            "level": 249.1,
+            "source": "6M Fib 0.618"
+          }
+        ],
+        "fib_6m": {
+          "0.236": 272.65,
+          "0.382": 263.65,
+          "0.500": 256.38,
+          "0.618": 249.1,
+          "0.786": 238.74
+        },
+        "series_as_of": "2026-11-30"
+      },
+      "diagnostic_sentiment": {
+        "label": "Moderately bullish",
+        "positive_pct": 69,
         "counts": {
           "bullish": 8,
-          "favorable": 1,
-          "bearish": 9,
-          "neutral": 4,
+          "favorable": 3,
+          "bearish": 5,
+          "neutral": 6,
           "context": 2
         }
       }
     },
     "AAOI": {
       "ticker": "AAOI",
-      "as_of": "2026-11-27",
-      "price": 40.9,
-      "long_term_score": 49.8,
+      "as_of": "2026-11-30",
+      "price": 42.08,
+      "long_term_score": 49.7,
       "long_term_rating": "HOLD",
-      "entry_score": 39.6,
+      "entry_score": 35.1,
       "entry_quality": "WAIT",
-      "composite_score": 48.5,
+      "composite_score": 47.1,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 36.51,
+        "rsi14": 37.9,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 0.63,
-        "adx14": 39.7,
-        "dist_20dma": -0.156187759349958,
-        "dist_50dma": -0.4654055798386655,
-        "dist_200dma": -0.6436189367650957,
-        "sma20": 48.47,
-        "sma50": 76.51,
+        "macd_hist": 1.09,
+        "adx14": 38.76,
+        "dist_20dma": -0.10699882110862668,
+        "dist_50dma": -0.44075867399544055,
+        "dist_200dma": -0.6333065219366953,
+        "sma20": 47.12,
+        "sma50": 75.24,
         "sma200": 114.76,
         "trend": "BEARISH"
       },
@@ -947,7 +971,7 @@
           "0.618": 100.23,
           "0.786": 70.49
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Moderately bearish",
@@ -961,28 +985,85 @@
         }
       }
     },
-    "CEG": {
-      "ticker": "CEG",
-      "as_of": "2026-11-27",
-      "price": 238.1,
-      "long_term_score": 38.5,
+    "AVAV": {
+      "ticker": "AVAV",
+      "as_of": "2026-11-30",
+      "price": 100.26,
+      "long_term_score": 44.8,
       "long_term_rating": "AVOID",
-      "entry_score": 51.6,
+      "entry_score": 34.5,
       "entry_quality": "WAIT",
-      "composite_score": 45.0,
+      "composite_score": 43.8,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 40.49,
+        "rsi14": 41.96,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -3.05,
-        "adx14": 15.96,
-        "dist_20dma": -0.07768967988865183,
-        "dist_50dma": -0.09928030831193113,
-        "dist_200dma": -0.1400694724968593,
-        "sma20": 258.16,
-        "sma50": 264.34,
-        "sma200": 276.88,
+        "macd_hist": -0.52,
+        "adx14": 30.84,
+        "dist_20dma": -0.06869596302515868,
+        "dist_50dma": -0.1920106732748924,
+        "dist_200dma": -0.3992845927152766,
+        "sma20": 107.66,
+        "sma50": 124.09,
+        "sma200": 166.9,
+        "trend": "BEARISH"
+      },
+      "support": {
+        "key_support": 100.4,
+        "supports": [
+          {
+            "level": 100.4,
+            "source": "swing low"
+          },
+          {
+            "level": 86.2,
+            "source": "swing low + 20D low + 60D low"
+          }
+        ],
+        "fib_6m": {
+          "0.236": 178.67,
+          "0.382": 160.63,
+          "0.500": 146.05,
+          "0.618": 131.47,
+          "0.786": 110.71
+        },
+        "series_as_of": "2026-11-30"
+      },
+      "diagnostic_sentiment": {
+        "label": "Bearish",
+        "positive_pct": 26,
+        "counts": {
+          "bullish": 3,
+          "favorable": 2,
+          "bearish": 14,
+          "neutral": 3,
+          "context": 2
+        }
+      }
+    },
+    "CEG": {
+      "ticker": "CEG",
+      "as_of": "2026-11-30",
+      "price": 239.7,
+      "long_term_score": 38.3,
+      "long_term_rating": "AVOID",
+      "entry_score": 48.4,
+      "entry_quality": "WAIT",
+      "composite_score": 43.8,
+      "short_put_eligible": false,
+      "technical": {
+        "rsi14": 41.37,
+        "macd": null,
+        "macd_signal": null,
+        "macd_hist": -2.82,
+        "adx14": 16.59,
+        "dist_20dma": -0.06746780326479251,
+        "dist_50dma": -0.09222337800438962,
+        "dist_200dma": -0.13374680778220416,
+        "sma20": 257.04,
+        "sma50": 264.05,
+        "sma200": 276.71,
         "trend": "BEARISH"
       },
       "support": {
@@ -1004,7 +1085,7 @@
           "0.618": 259.02,
           "0.786": 245.35
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Mixed / neutral",
@@ -1018,81 +1099,28 @@
         }
       }
     },
-    "AVAV": {
-      "ticker": "AVAV",
-      "as_of": "2026-11-27",
-      "price": 95.78,
-      "long_term_score": 44.9,
-      "long_term_rating": "AVOID",
-      "entry_score": 33.2,
-      "entry_quality": "WAIT",
-      "composite_score": 43.4,
-      "short_put_eligible": false,
-      "technical": {
-        "rsi14": 37.63,
-        "macd": null,
-        "macd_signal": null,
-        "macd_hist": -1.39,
-        "adx14": 30.62,
-        "dist_20dma": -0.12086501372969594,
-        "dist_50dma": -0.23547011063279777,
-        "dist_200dma": -0.42843605918244343,
-        "sma20": 108.95,
-        "sma50": 125.28,
-        "sma200": 167.58,
-        "trend": "BEARISH"
-      },
-      "support": {
-        "key_support": 86.2,
-        "supports": [
-          {
-            "level": 86.2,
-            "source": "swing low + 20D low + 60D low"
-          }
-        ],
-        "fib_6m": {
-          "0.236": 179.52,
-          "0.382": 161.32,
-          "0.500": 146.6,
-          "0.618": 131.89,
-          "0.786": 110.95
-        },
-        "series_as_of": "2026-11-27"
-      },
-      "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 25,
-        "counts": {
-          "bullish": 3,
-          "favorable": 2,
-          "bearish": 15,
-          "neutral": 2,
-          "context": 2
-        }
-      }
-    },
     "KTOS": {
       "ticker": "KTOS",
-      "as_of": "2026-11-27",
-      "price": 30.39,
-      "long_term_score": 42.8,
+      "as_of": "2026-11-30",
+      "price": 30.7,
+      "long_term_score": 42.7,
       "long_term_rating": "AVOID",
-      "entry_score": 34.2,
+      "entry_score": 30.9,
       "entry_quality": "WAIT",
-      "composite_score": 40.8,
+      "composite_score": 39.8,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 38.09,
+        "rsi14": 39.22,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.18,
-        "adx14": 43.06,
-        "dist_20dma": -0.09562992955524319,
-        "dist_50dma": -0.2185008898663231,
-        "dist_200dma": -0.46840890971399596,
-        "sma20": 33.6,
-        "sma50": 38.89,
-        "sma200": 57.17,
+        "macd_hist": 0.03,
+        "adx14": 43.08,
+        "dist_20dma": -0.07205897067264377,
+        "dist_50dma": -0.20366467419195944,
+        "dist_200dma": -0.4603265142306461,
+        "sma20": 33.08,
+        "sma50": 38.55,
+        "sma200": 56.89,
         "trend": "BEARISH"
       },
       "support": {
@@ -1110,47 +1138,51 @@
           "0.618": 42.07,
           "0.786": 35.27
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 25,
+        "label": "Moderately bearish",
+        "positive_pct": 32,
         "counts": {
-          "bullish": 3,
+          "bullish": 4,
           "favorable": 2,
-          "bearish": 15,
-          "neutral": 2,
+          "bearish": 13,
+          "neutral": 3,
           "context": 2
         }
       }
     },
     "APLD": {
       "ticker": "APLD",
-      "as_of": "2026-11-27",
-      "price": 12.99,
-      "long_term_score": 39.0,
+      "as_of": "2026-11-30",
+      "price": 13.88,
+      "long_term_score": 38.9,
       "long_term_rating": "AVOID",
-      "entry_score": 29.9,
+      "entry_score": 33.2,
       "entry_quality": "WAIT",
-      "composite_score": 38.8,
+      "composite_score": 39.8,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 39.09,
+        "rsi14": 42.64,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -0.05,
-        "adx14": 35.23,
-        "dist_20dma": -0.14100085739718293,
-        "dist_50dma": -0.34497157241481746,
-        "dist_200dma": -0.557219352400569,
-        "sma20": 15.12,
-        "sma50": 19.83,
-        "sma200": 29.34,
+        "macd_hist": 0.07,
+        "adx14": 34.32,
+        "dist_20dma": -0.07004789466737915,
+        "dist_50dma": -0.2898948090067289,
+        "dist_200dma": -0.5250783731744428,
+        "sma20": 14.93,
+        "sma50": 19.55,
+        "sma200": 29.23,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 11.31,
+        "key_support": 13.11,
         "supports": [
+          {
+            "level": 13.11,
+            "source": "swing low"
+          },
           {
             "level": 11.31,
             "source": "swing low + 20D low + 60D low"
@@ -1163,42 +1195,103 @@
           "0.618": 25.85,
           "0.786": 19.22
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Bearish",
-        "positive_pct": 16,
+        "positive_pct": 24,
         "counts": {
-          "bullish": 3,
+          "bullish": 4,
           "favorable": 0,
-          "bearish": 16,
-          "neutral": 1,
+          "bearish": 13,
+          "neutral": 3,
           "context": 4
+        }
+      }
+    },
+    "RKLB": {
+      "ticker": "RKLB",
+      "as_of": "2026-11-30",
+      "price": 54.27,
+      "long_term_score": 37.8,
+      "long_term_rating": "AVOID",
+      "entry_score": 44.3,
+      "entry_quality": "WAIT",
+      "composite_score": 38.4,
+      "short_put_eligible": false,
+      "technical": {
+        "rsi14": 49.4,
+        "macd": null,
+        "macd_signal": null,
+        "macd_hist": -0.17,
+        "adx14": 24.01,
+        "dist_20dma": 0.004135336098392672,
+        "dist_50dma": -0.09330578827382818,
+        "dist_200dma": -0.29680301958382804,
+        "sma20": 54.05,
+        "sma50": 59.85,
+        "sma200": 77.18,
+        "trend": "BEARISH"
+      },
+      "support": {
+        "key_support": 54.05,
+        "supports": [
+          {
+            "level": 54.05,
+            "source": "20DMA"
+          },
+          {
+            "level": 49.69,
+            "source": "swing low"
+          },
+          {
+            "level": 43.89,
+            "source": "swing low"
+          }
+        ],
+        "fib_6m": {
+          "0.236": 108.04,
+          "0.382": 95.44,
+          "0.500": 85.26,
+          "0.618": 75.08,
+          "0.786": 60.58
+        },
+        "series_as_of": "2026-11-30"
+      },
+      "diagnostic_sentiment": {
+        "label": "Moderately bearish",
+        "positive_pct": 39,
+        "counts": {
+          "bullish": 6,
+          "favorable": 1,
+          "bearish": 11,
+          "neutral": 3,
+          "context": 3
         }
       }
     },
     "NBIS": {
       "ticker": "NBIS",
-      "as_of": "2026-11-27",
-      "price": 89.46,
-      "long_term_score": 40.5,
+      "as_of": "2026-11-30",
+      "price": 95.33,
+      "long_term_score": 40.4,
       "long_term_rating": "AVOID",
-      "entry_score": 32.5,
+      "entry_score": 31.7,
       "entry_quality": "WAIT",
-      "composite_score": 38.4,
+      "composite_score": 38.1,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 35.17,
+        "rsi14": 37.94,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": -1.01,
-        "adx14": 37.47,
-        "dist_20dma": -0.24542148486922744,
-        "dist_50dma": -0.4785272920701479,
-        "dist_200dma": -0.5023042691315737,
-        "sma20": 118.56,
-        "sma50": 171.55,
-        "sma200": 179.75,
+        "macd_hist": 0.1,
+        "adx14": 36.7,
+        "dist_20dma": -0.175458346026362,
+        "dist_50dma": -0.4358784300733012,
+        "dist_200dma": -0.4697300932644851,
+        "sma20": 115.62,
+        "sma50": 168.99,
+        "sma200": 179.78,
         "trend": "BEARISH"
       },
       "support": {
@@ -1220,71 +1313,14 @@
           "0.618": 161.27,
           "0.786": 123.59
         },
-        "series_as_of": "2026-11-27"
-      },
-      "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 16,
-        "counts": {
-          "bullish": 3,
-          "favorable": 0,
-          "bearish": 16,
-          "neutral": 2,
-          "context": 3
-        }
-      }
-    },
-    "RKLB": {
-      "ticker": "RKLB",
-      "as_of": "2026-11-27",
-      "price": 50.88,
-      "long_term_score": 37.4,
-      "long_term_rating": "AVOID",
-      "entry_score": 41.8,
-      "entry_quality": "WAIT",
-      "composite_score": 37.4,
-      "short_put_eligible": false,
-      "technical": {
-        "rsi14": 45.17,
-        "macd": null,
-        "macd_signal": null,
-        "macd_hist": -0.64,
-        "adx14": 24.63,
-        "dist_20dma": -0.058988873637954575,
-        "dist_50dma": -0.15285841495400154,
-        "dist_200dma": -0.3412295871330554,
-        "sma20": 54.07,
-        "sma50": 60.06,
-        "sma200": 77.23,
-        "trend": "BEARISH"
-      },
-      "support": {
-        "key_support": 49.69,
-        "supports": [
-          {
-            "level": 49.69,
-            "source": "swing low"
-          },
-          {
-            "level": 43.89,
-            "source": "swing low + 20D low + 60D low"
-          }
-        ],
-        "fib_6m": {
-          "0.236": 113.56,
-          "0.382": 99.91,
-          "0.500": 88.88,
-          "0.618": 77.84,
-          "0.786": 62.13
-        },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Bearish",
         "positive_pct": 22,
         "counts": {
-          "bullish": 3,
-          "favorable": 1,
+          "bullish": 4,
+          "favorable": 0,
           "bearish": 14,
           "neutral": 3,
           "context": 3
@@ -1293,31 +1329,35 @@
     },
     "MP": {
       "ticker": "MP",
-      "as_of": "2026-11-27",
-      "price": 35.81,
-      "long_term_score": 36.6,
+      "as_of": "2026-11-30",
+      "price": 37.14,
+      "long_term_score": 37.8,
       "long_term_rating": "AVOID",
-      "entry_score": 43.6,
+      "entry_score": 43.7,
       "entry_quality": "WAIT",
-      "composite_score": 36.3,
+      "composite_score": 37.4,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 43.97,
+        "rsi14": 48.28,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 0.26,
-        "adx14": 29.96,
-        "dist_20dma": -0.01624929616365156,
-        "dist_50dma": -0.12763217660388548,
-        "dist_200dma": -0.31903837444258654,
-        "sma20": 36.4,
-        "sma50": 41.05,
-        "sma200": 52.59,
+        "macd_hist": 0.37,
+        "adx14": 28.99,
+        "dist_20dma": 0.02370450034439786,
+        "dist_50dma": -0.09074886531789739,
+        "dist_200dma": -0.2923908311030866,
+        "sma20": 36.28,
+        "sma50": 40.85,
+        "sma200": 52.49,
         "trend": "BEARISH"
       },
       "support": {
-        "key_support": 34.64,
+        "key_support": 37.11,
         "supports": [
+          {
+            "level": 37.11,
+            "source": "swing low + 20DMA"
+          },
           {
             "level": 34.64,
             "source": "swing low"
@@ -1325,10 +1365,6 @@
           {
             "level": 33.57,
             "source": "swing low"
-          },
-          {
-            "level": 31.9,
-            "source": "20D low"
           }
         ],
         "fib_6m": {
@@ -1338,42 +1374,42 @@
           "0.618": 47.8,
           "0.786": 40.81
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
-        "label": "Bearish",
-        "positive_pct": 28,
+        "label": "Moderately bearish",
+        "positive_pct": 37,
         "counts": {
-          "bullish": 4,
+          "bullish": 6,
           "favorable": 1,
-          "bearish": 13,
-          "neutral": 4,
+          "bearish": 12,
+          "neutral": 3,
           "context": 2
         }
       }
     },
     "IREN": {
       "ticker": "IREN",
-      "as_of": "2026-11-27",
-      "price": 13.61,
-      "long_term_score": 42.5,
+      "as_of": "2026-11-30",
+      "price": 14.89,
+      "long_term_score": 42.4,
       "long_term_rating": "AVOID",
-      "entry_score": 29.0,
+      "entry_score": 32.7,
       "entry_quality": "WAIT",
-      "composite_score": 36.0,
+      "composite_score": 37.0,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 33.42,
+        "rsi14": 37.48,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 0.07,
-        "adx14": 54.07,
-        "dist_20dma": -0.24210996705744348,
-        "dist_50dma": -0.5257129220281715,
-        "dist_200dma": -0.6690989960344023,
-        "sma20": 17.96,
-        "sma50": 28.7,
-        "sma200": 41.13,
+        "macd_hist": 0.27,
+        "adx14": 53.01,
+        "dist_20dma": -0.1493737154972946,
+        "dist_50dma": -0.4693494846687233,
+        "dist_200dma": -0.6368684516501795,
+        "sma20": 17.5,
+        "sma50": 28.06,
+        "sma200": 41.0,
         "trend": "BEARISH"
       },
       "support": {
@@ -1391,7 +1427,7 @@
           "0.618": 34.02,
           "0.786": 24.05
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Bearish",
@@ -1407,26 +1443,26 @@
     },
     "SOXL": {
       "ticker": "SOXL",
-      "as_of": "2026-11-27",
-      "price": 36.57,
-      "long_term_score": 30.4,
+      "as_of": "2026-11-30",
+      "price": 39.6,
+      "long_term_score": 26.8,
       "long_term_rating": "AVOID",
-      "entry_score": 32.4,
+      "entry_score": 24.1,
       "entry_quality": "WAIT",
-      "composite_score": 33.2,
+      "composite_score": 27.4,
       "short_put_eligible": false,
       "technical": {
-        "rsi14": 35.98,
+        "rsi14": 37.99,
         "macd": null,
         "macd_signal": null,
-        "macd_hist": 0.12,
-        "adx14": 37.27,
-        "dist_20dma": -0.2978582501930809,
-        "dist_50dma": -0.6238665071406421,
-        "dist_200dma": -0.702896366531657,
-        "sma20": 52.08,
-        "sma50": 97.23,
-        "sma200": 123.09,
+        "macd_hist": 0.76,
+        "adx14": 37.02,
+        "dist_20dma": -0.2113282188752983,
+        "dist_50dma": -0.585541438128085,
+        "dist_200dma": -0.6779730486944084,
+        "sma20": 50.21,
+        "sma50": 95.55,
+        "sma200": 122.97,
         "trend": "BEARISH"
       },
       "support": {
@@ -1448,7 +1484,7 @@
           "0.618": 130.5,
           "0.786": 83.93
         },
-        "series_as_of": "2026-11-27"
+        "series_as_of": "2026-11-30"
       },
       "diagnostic_sentiment": {
         "label": "Bearish",
