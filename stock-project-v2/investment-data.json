@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-02",
-  "created_at": "Dec 02, 2026 07:47 PM EST",
+  "created_at": "Dec 03, 2026 03:38 PM EST",
   "scoring_version": "2.3-no-leverage-penalty",
   "current_era": 16,
   "era_start": "2026-09-30",
@@ -1314,42 +1314,42 @@
         "ticker": "NVDA",
         "buy_now_score": 61.0,
         "price": 151.72,
-        "atr14": 11.76,
-        "rsi14": 39.7,
+        "atr14": 11.72,
+        "rsi14": 39.8,
         "adx14": 44.3,
-        "sma20": 161.7,
-        "sma50": 197.93,
-        "sma200": 201.96,
+        "sma20": 161.45,
+        "sma50": 197.61,
+        "sma200": 201.64,
         "supports": [
           {
-            "level": 148.8,
+            "level": 148.56,
             "source": "swing low"
           },
           {
-            "level": 141.17,
+            "level": 140.94,
             "source": "swing low"
           },
           {
-            "level": 124.5,
+            "level": 124.3,
             "source": "20D low"
           }
         ],
         "entry_zone": [
-          144.68,
-          152.92
+          144.46,
+          152.66
         ],
         "deep_entry_zone": [
-          137.05,
-          145.29
+          136.84,
+          145.04
         ],
-        "breakout_trigger": 210.32,
-        "stop_reference": 131.76,
+        "breakout_trigger": 209.98,
+        "stop_reference": 131.56,
         "stance": "Near support \u2014 starter entry acceptable",
-        "distance_to_support_pct": 2.0,
+        "distance_to_support_pct": 2.1,
         "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
         "series_as_of": "2026-12-02"
       },
-      "support": 149.94,
+      "support": 149.7,
       "trend": "BEARISH",
       "sentiment": {
         "label": "Moderately bullish",
@@ -1967,7 +1967,7 @@
           128.68
         ],
         "breakout_trigger": 143.07,
-        "stop_reference": 121.02,
+        "stop_reference": 121.01,
         "stance": "Near support \u2014 starter entry acceptable",
         "distance_to_support_pct": 0.2,
         "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
@@ -6083,12 +6083,12 @@
           }
         ],
         "entry_zone": [
-          38.71,
-          41.05
+          38.7,
+          41.06
         ],
         "deep_entry_zone": [
-          35.88,
-          38.22
+          35.87,
+          38.23
         ],
         "breakout_trigger": 48.71,
         "stop_reference": 34.36,
@@ -9939,7 +9939,7 @@
         "ticker": "AVAV",
         "buy_now_score": 43.8,
         "price": 103.71,
-        "atr14": 7.14,
+        "atr14": 7.15,
         "rsi14": 45.2,
         "adx14": 29.9,
         "sma20": 105.66,
@@ -13431,7 +13431,7 @@
             "source": "ATR fallback"
           },
           {
-            "level": 8.13,
+            "level": 8.12,
             "source": "ATR fallback"
           }
         ],
