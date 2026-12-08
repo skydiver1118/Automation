@@ -1,20 +1,20 @@
 # Multi Bagger Action 10 + Candidates
 
-Recorded: 2026-12-08T02:43:25+00:00
+Recorded: 2026-12-08T23:52:32+00:00
 Research scores, not calibrated fivefold-return probabilities. Each row preserves its own market and source-review dates.
 
 | Tier | Rank | Ticker | Price | Market date | MB screen | E&V screen | Technical | Evidence status |
 |---|---:|---|---:|---|---:|---:|---:|---|
-| action | 1 | ETN | 328.2099914550781 | 2026-12-07 | 74.8 | 60.2 | 38.1 | provisional_with_explicit_gaps |
+| action | 1 | ETN | 329.0199890136719 | 2026-12-08 | 74.8 | 59.9 | 37.7 | provisional_with_explicit_gaps |
 | action | 2 | ZETA | 33.540000915527344 | 2026-12-07 | 73.9 | 76.1 | 68.4 | provisional_with_explicit_gaps |
-| action | 3 | HUBB | 437.3299865722656 | 2026-12-07 | 70.6 | 60.5 | 56.4 | provisional_with_explicit_gaps |
-| action | 4 | CRMD | 5.699999809265137 | 2026-12-07 | 69.8 | 69.3 | 55.9 | provisional_with_explicit_gaps |
-| action | 5 | VST | 129.2100067138672 | 2026-12-07 | 69.4 | 65.6 | 56.9 | provisional_with_explicit_gaps |
-| action | 6 | AXTI | 33.720001220703125 | 2026-12-07 | 65.4 | 58.8 | 31.2 | provisional_with_explicit_gaps |
-| action | 7 | KTOS | 29.65999984741211 | 2026-12-07 | 63.3 | 47.7 | 30.8 | provisional_with_explicit_gaps |
-| action | 8 | AVAV | 99.58999633789062 | 2026-12-07 | 60.7 | 48.8 | 34.7 | provisional_with_explicit_gaps |
-| action | 9 | EVLV | 4.980000019073486 | 2026-12-07 | 59.0 | 54.1 | 71.3 | provisional_with_explicit_gaps |
-| action | 10 | BKSY | 15.029999732971191 | 2026-12-07 | 58.3 | 49.9 | 14.0 | provisional_with_explicit_gaps |
+| action | 3 | HUBB | 433.17999267578125 | 2026-12-08 | 70.6 | 60.6 | 45.9 | provisional_with_explicit_gaps |
+| action | 4 | CRMD | 5.53000020980835 | 2026-12-08 | 69.8 | 69.4 | 51.7 | provisional_with_explicit_gaps |
+| action | 5 | VST | 131.0500030517578 | 2026-12-08 | 69.1 | 65.4 | 56.9 | provisional_with_explicit_gaps |
+| action | 6 | AXTI | 33.36000061035156 | 2026-12-08 | 65.4 | 59.0 | 30.0 | provisional_with_explicit_gaps |
+| action | 7 | KTOS | 30.469999313354492 | 2026-12-08 | 63.2 | 47.2 | 34.1 | provisional_with_explicit_gaps |
+| action | 8 | AVAV | 104.63999938964844 | 2026-12-08 | 60.5 | 48.2 | 50.7 | provisional_with_explicit_gaps |
+| action | 9 | EVLV | 4.860000133514404 | 2026-12-08 | 59.0 | 54.5 | 68.8 | provisional_with_explicit_gaps |
+| action | 10 | BKSY | 16.06999969482422 | 2026-12-08 | 58.2 | 49.0 | 18.2 | provisional_with_explicit_gaps |
 | candidate | 1 | AMPX | 7.329999923706055 | 2026-12-04 | 55.7 | 17.2 | 48.4 | provisional_with_explicit_gaps |
 | candidate | 2 | NBIS | 101.6500015258789 | 2026-12-04 | 54.0 | 53.1 | 30.1 | provisional_with_explicit_gaps |
 | candidate | 3 | RGTI | 10.675000190734863 | 2026-12-04 | 53.3 | 7.6 | 54.7 | provisional_with_explicit_gaps |
@@ -50,8 +50,8 @@ Audit: ./evidence_audit/2026-09-06/ETN.json. Reviewed: 2026-09-07T01:58:22+00:00
 Audit: ./evidence_audit/2026-09-06/ZETA.json. Reviewed: 2026-09-07T01:58:22+00:00
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
-- New filed disclosure requires source review
-- New financial period; audited statement bridge not yet updated
+- ValueError: Insufficient/exact-session price data
+- Latest market refresh failed; retained values keep their original dates.
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## HUBB — provisional_with_explicit_gaps
