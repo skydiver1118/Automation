@@ -1,298 +1,258 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "top3": [
     {
       "rank": 1,
-      "ticker": "QTUM",
-      "buy_now_score": 65.0,
-      "price": 125.86,
-      "atr14": 5.06,
-      "rsi14": 48.0,
-      "adx14": 24.8,
-      "sma20": 124.64,
-      "sma50": 135.02,
-      "sma200": 138.48,
-      "supports": [
-        {
-          "level": 124.82,
-          "source": "swing low + 20DMA"
-        },
-        {
-          "level": 119.01,
-          "source": "swing low"
-        },
-        {
-          "level": 110.69,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        123.05,
-        126.59
-      ],
-      "deep_entry_zone": [
-        117.24,
-        120.78
-      ],
-      "breakout_trigger": 136.25,
-      "stop_reference": 114.96,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.8,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 2,
       "ticker": "MU",
-      "buy_now_score": 64.7,
-      "price": 665.15,
-      "atr14": 61.49,
-      "rsi14": 42.9,
-      "adx14": 26.8,
-      "sma20": 704.68,
-      "sma50": 839.4,
-      "sma200": 787.8,
+      "buy_now_score": 67.2,
+      "price": 739.08,
+      "atr14": 62.51,
+      "rsi14": 50.0,
+      "adx14": 25.3,
+      "sma20": 705.37,
+      "sma50": 832.88,
+      "sma200": 789.4,
       "supports": [
         {
-          "level": 653.88,
+          "level": 705.37,
+          "source": "20DMA"
+        },
+        {
+          "level": 666.88,
           "source": "swing low"
         },
         {
           "level": 585.25,
           "source": "swing low"
-        },
-        {
-          "level": 548.13,
-          "source": "20D low"
         }
       ],
       "entry_zone": [
-        632.36,
-        675.4
+        683.49,
+        727.25
       ],
       "deep_entry_zone": [
-        563.73,
-        606.77
+        645.0,
+        688.76
       ],
-      "breakout_trigger": 833.73,
-      "stop_reference": 536.05,
+      "breakout_trigger": 833.83,
+      "stop_reference": 616.87,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 1.7,
+      "distance_to_support_pct": 4.8,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "ticker": "NVDA",
-      "buy_now_score": 62.7,
-      "price": 129.86,
-      "atr14": 11.05,
-      "rsi14": 31.5,
+      "buy_now_score": 63.0,
+      "price": 132.82,
+      "atr14": 10.66,
+      "rsi14": 33.8,
       "adx14": 43.9,
-      "sma20": 151.66,
-      "sma50": 190.57,
-      "sma200": 200.62,
+      "sma20": 149.87,
+      "sma50": 188.68,
+      "sma200": 200.32,
       "supports": [
         {
           "level": 126.54,
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 102.24,
+          "level": 106.16,
           "source": "ATR fallback"
         },
         {
-          "level": 91.19,
+          "level": 95.5,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        122.67,
-        130.41
+        122.81,
+        130.27
       ],
       "deep_entry_zone": [
-        98.37,
-        106.11
+        102.43,
+        109.89
       ],
-      "breakout_trigger": 180.74,
-      "stop_reference": 93.4,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 2.6,
+      "breakout_trigger": 178.32,
+      "stop_reference": 97.63,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 5.0,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    }
-  ],
-  "securities": [
-    {
-      "rank": 1,
-      "ticker": "QTUM",
-      "buy_now_score": 65.0,
-      "price": 125.86,
-      "atr14": 5.06,
-      "rsi14": 48.0,
-      "adx14": 24.8,
-      "sma20": 124.64,
-      "sma50": 135.02,
-      "sma200": 138.48,
-      "supports": [
-        {
-          "level": 124.82,
-          "source": "swing low + 20DMA"
-        },
-        {
-          "level": 119.01,
-          "source": "swing low"
-        },
-        {
-          "level": 110.69,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        123.05,
-        126.59
-      ],
-      "deep_entry_zone": [
-        117.24,
-        120.78
-      ],
-      "breakout_trigger": 136.25,
-      "stop_reference": 114.96,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.8,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 2,
-      "ticker": "MU",
-      "buy_now_score": 64.7,
-      "price": 665.15,
-      "atr14": 61.49,
-      "rsi14": 42.9,
-      "adx14": 26.8,
-      "sma20": 704.68,
-      "sma50": 839.4,
-      "sma200": 787.8,
-      "supports": [
-        {
-          "level": 653.88,
-          "source": "swing low"
-        },
-        {
-          "level": 585.25,
-          "source": "swing low"
-        },
-        {
-          "level": 548.13,
-          "source": "20D low"
-        }
-      ],
-      "entry_zone": [
-        632.36,
-        675.4
-      ],
-      "deep_entry_zone": [
-        563.73,
-        606.77
-      ],
-      "breakout_trigger": 833.73,
-      "stop_reference": 536.05,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 1.7,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 3,
-      "ticker": "NVDA",
-      "buy_now_score": 62.7,
-      "price": 129.86,
-      "atr14": 11.05,
-      "rsi14": 31.5,
-      "adx14": 43.9,
-      "sma20": 151.66,
-      "sma50": 190.57,
-      "sma200": 200.62,
-      "supports": [
-        {
-          "level": 126.54,
-          "source": "swing low + 20D low + 60D low"
-        },
-        {
-          "level": 102.24,
-          "source": "ATR fallback"
-        },
-        {
-          "level": 91.19,
-          "source": "ATR fallback"
-        }
-      ],
-      "entry_zone": [
-        122.67,
-        130.41
-      ],
-      "deep_entry_zone": [
-        98.37,
-        106.11
-      ],
-      "breakout_trigger": 180.74,
-      "stop_reference": 93.4,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 2.6,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 4,
       "ticker": "VST",
-      "buy_now_score": 59.3,
-      "price": 131.05,
-      "atr14": 6.2,
-      "rsi14": 50.4,
-      "adx14": 17.4,
-      "sma20": 127.9,
-      "sma50": 137.98,
-      "sma200": 148.94,
+      "buy_now_score": 60.7,
+      "price": 137.04,
+      "atr14": 6.25,
+      "rsi14": 56.1,
+      "adx14": 16.2,
+      "sma20": 128.2,
+      "sma50": 137.9,
+      "sma200": 148.77,
       "supports": [
         {
-          "level": 127.9,
+          "level": 136.17,
+          "source": "swing low + 6M Fib 0.618"
+        },
+        {
+          "level": 128.2,
           "source": "20DMA"
         },
         {
           "level": 123.24,
           "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        133.98,
+        138.36
+      ],
+      "deep_entry_zone": [
+        126.01,
+        130.39
+      ],
+      "breakout_trigger": 137.54,
+      "stop_reference": 123.2,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 0.6,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    }
+  ],
+  "securities": [
+    {
+      "rank": 1,
+      "ticker": "MU",
+      "buy_now_score": 67.2,
+      "price": 739.08,
+      "atr14": 62.51,
+      "rsi14": 50.0,
+      "adx14": 25.3,
+      "sma20": 705.37,
+      "sma50": 832.88,
+      "sma200": 789.4,
+      "supports": [
+        {
+          "level": 705.37,
+          "source": "20DMA"
         },
         {
-          "level": 115.51,
+          "level": 666.88,
+          "source": "swing low"
+        },
+        {
+          "level": 585.25,
           "source": "swing low"
         }
       ],
       "entry_zone": [
-        125.73,
-        130.07
+        683.49,
+        727.25
       ],
       "deep_entry_zone": [
-        121.07,
-        125.41
+        645.0,
+        688.76
       ],
-      "breakout_trigger": 137.54,
-      "stop_reference": 118.28,
+      "breakout_trigger": 833.83,
+      "stop_reference": 616.87,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 2.5,
+      "distance_to_support_pct": 4.8,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
-      "rank": 5,
+      "rank": 2,
+      "ticker": "NVDA",
+      "buy_now_score": 63.0,
+      "price": 132.82,
+      "atr14": 10.66,
+      "rsi14": 33.8,
+      "adx14": 43.9,
+      "sma20": 149.87,
+      "sma50": 188.68,
+      "sma200": 200.32,
+      "supports": [
+        {
+          "level": 126.54,
+          "source": "swing low + 20D low + 60D low"
+        },
+        {
+          "level": 106.16,
+          "source": "ATR fallback"
+        },
+        {
+          "level": 95.5,
+          "source": "ATR fallback"
+        }
+      ],
+      "entry_zone": [
+        122.81,
+        130.27
+      ],
+      "deep_entry_zone": [
+        102.43,
+        109.89
+      ],
+      "breakout_trigger": 178.32,
+      "stop_reference": 97.63,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 5.0,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 3,
+      "ticker": "VST",
+      "buy_now_score": 60.7,
+      "price": 137.04,
+      "atr14": 6.25,
+      "rsi14": 56.1,
+      "adx14": 16.2,
+      "sma20": 128.2,
+      "sma50": 137.9,
+      "sma200": 148.77,
+      "supports": [
+        {
+          "level": 136.17,
+          "source": "swing low + 6M Fib 0.618"
+        },
+        {
+          "level": 128.2,
+          "source": "20DMA"
+        },
+        {
+          "level": 123.24,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        133.98,
+        138.36
+      ],
+      "deep_entry_zone": [
+        126.01,
+        130.39
+      ],
+      "breakout_trigger": 137.54,
+      "stop_reference": 123.2,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 0.6,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 4,
       "ticker": "AXTI",
-      "buy_now_score": 57.4,
-      "price": 33.36,
-      "atr14": 5.36,
-      "rsi14": 40.8,
-      "adx14": 17.4,
-      "sma20": 37.36,
-      "sma50": 51.92,
+      "buy_now_score": 57.0,
+      "price": 34.62,
+      "atr14": 5.13,
+      "rsi14": 42.5,
+      "adx14": 17.3,
+      "sma20": 37.12,
+      "sma50": 51.05,
       "sma200": 67.07,
       "supports": [
         {
@@ -304,36 +264,236 @@
           "source": "20D low + 60D low + swing low"
         },
         {
-          "level": 14.6,
+          "level": 16.66,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        29.47,
-        33.23
+        29.55,
+        33.15
       ],
       "deep_entry_zone": [
-        25.73,
-        29.49
+        25.81,
+        29.41
       ],
-      "breakout_trigger": 49.58,
-      "stop_reference": 23.32,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 6.4,
+      "breakout_trigger": 49.55,
+      "stop_reference": 23.5,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 10.4,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 5,
+      "ticker": "LITE",
+      "buy_now_score": 56.0,
+      "price": 582.62,
+      "atr14": 55.8,
+      "rsi14": 47.2,
+      "adx14": 19.1,
+      "sma20": 557.29,
+      "sma50": 738.12,
+      "sma200": 812.8,
+      "supports": [
+        {
+          "level": 557.29,
+          "source": "20DMA"
+        },
+        {
+          "level": 524.03,
+          "source": "swing low"
+        },
+        {
+          "level": 456.09,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        537.76,
+        576.82
+      ],
+      "deep_entry_zone": [
+        504.5,
+        543.56
+      ],
+      "breakout_trigger": 684.25,
+      "stop_reference": 479.39,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 4.5,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 6,
+      "ticker": "MRVL",
+      "buy_now_score": 55.6,
+      "price": 153.88,
+      "atr14": 13.43,
+      "rsi14": 46.6,
+      "adx14": 26.3,
+      "sma20": 147.57,
+      "sma50": 196.05,
+      "sma200": 192.56,
+      "supports": [
+        {
+          "level": 147.57,
+          "source": "20DMA"
+        },
+        {
+          "level": 138.97,
+          "source": "swing low"
+        },
+        {
+          "level": 132.54,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        142.87,
+        152.27
+      ],
+      "deep_entry_zone": [
+        134.27,
+        143.67
+      ],
+      "breakout_trigger": 175.87,
+      "stop_reference": 128.22,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 4.3,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 7,
+      "ticker": "DRAM",
+      "buy_now_score": 55.4,
+      "price": 42.08,
+      "atr14": 3.13,
+      "rsi14": 49.9,
+      "adx14": 22.0,
+      "sma20": 40.1,
+      "sma50": 46.47,
+      "sma200": null,
+      "supports": [
+        {
+          "level": 40.1,
+          "source": "20DMA"
+        },
+        {
+          "level": 38.66,
+          "source": "swing low"
+        },
+        {
+          "level": 37.05,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        39.0,
+        41.2
+      ],
+      "deep_entry_zone": [
+        37.56,
+        39.76
+      ],
+      "breakout_trigger": 46.19,
+      "stop_reference": 36.15,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 4.9,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 8,
+      "ticker": "QTUM",
+      "buy_now_score": 54.9,
+      "price": 127.78,
+      "atr14": 4.93,
+      "rsi14": 50.1,
+      "adx14": 23.5,
+      "sma20": 124.52,
+      "sma50": 134.54,
+      "sma200": 138.54,
+      "supports": [
+        {
+          "level": 124.82,
+          "source": "swing low + 20DMA"
+        },
+        {
+          "level": 119.01,
+          "source": "swing low"
+        },
+        {
+          "level": 110.69,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        123.1,
+        126.54
+      ],
+      "deep_entry_zone": [
+        117.29,
+        120.73
+      ],
+      "breakout_trigger": 136.23,
+      "stop_reference": 115.07,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 2.4,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 9,
+      "ticker": "META",
+      "buy_now_score": 54.9,
+      "price": 651.17,
+      "atr14": 24.49,
+      "rsi14": 54.6,
+      "adx14": 17.8,
+      "sma20": 624.12,
+      "sma50": 656.79,
+      "sma200": 626.71,
+      "supports": [
+        {
+          "level": 626.71,
+          "source": "200DMA + 20DMA + swing low + 6M Fib 0.618"
+        },
+        {
+          "level": 609.0,
+          "source": "swing low"
+        },
+        {
+          "level": 583.8,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        618.14,
+        635.28
+      ],
+      "deep_entry_zone": [
+        600.43,
+        617.57
+      ],
+      "breakout_trigger": 671.75,
+      "stop_reference": 589.41,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 3.9,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 10,
       "ticker": "AVGO",
-      "buy_now_score": 56.8,
-      "price": 312.04,
-      "atr14": 18.06,
-      "rsi14": 44.6,
-      "adx14": 15.3,
-      "sma20": 329.33,
-      "sma50": 335.8,
-      "sma200": 366.21,
+      "buy_now_score": 54.7,
+      "price": 316.37,
+      "atr14": 17.58,
+      "rsi14": 46.2,
+      "adx14": 15.2,
+      "sma20": 328.55,
+      "sma50": 335.03,
+      "sma200": 366.17,
       "supports": [
         {
           "level": 300.75,
@@ -349,155 +509,35 @@
         }
       ],
       "entry_zone": [
-        294.43,
-        307.07
+        294.6,
+        306.9
       ],
       "deep_entry_zone": [
-        283.45,
-        296.09
+        283.62,
+        295.92
       ],
-      "breakout_trigger": 371.63,
-      "stop_reference": 275.33,
+      "breakout_trigger": 371.58,
+      "stop_reference": 275.71,
       "stance": "Prefer pullback into first support",
-      "distance_to_support_pct": 3.8,
+      "distance_to_support_pct": 5.2,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
-      "rank": 7,
-      "ticker": "MRVL",
-      "buy_now_score": 56.5,
-      "price": 146.79,
-      "atr14": 13.85,
-      "rsi14": 43.0,
-      "adx14": 27.2,
-      "sma20": 147.6,
-      "sma50": 198.23,
-      "sma200": 192.18,
-      "supports": [
-        {
-          "level": 138.97,
-          "source": "swing low"
-        },
-        {
-          "level": 132.54,
-          "source": "swing low"
-        },
-        {
-          "level": 120.56,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        134.12,
-        143.82
-      ],
-      "deep_entry_zone": [
-        127.69,
-        137.39
-      ],
-      "breakout_trigger": 175.92,
-      "stop_reference": 121.46,
-      "stance": "Prefer pullback into first support",
-      "distance_to_support_pct": 5.6,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 8,
-      "ticker": "META",
-      "buy_now_score": 56.3,
-      "price": 660.62,
-      "atr14": 24.6,
-      "rsi14": 57.4,
-      "adx14": 19.0,
-      "sma20": 623.63,
-      "sma50": 658.54,
-      "sma200": 626.64,
-      "supports": [
-        {
-          "level": 658.54,
-          "source": "50DMA + 6M Fib 0.500"
-        },
-        {
-          "level": 626.64,
-          "source": "200DMA + 20DMA + swing low + 6M Fib 0.618"
-        },
-        {
-          "level": 609.0,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        649.93,
-        667.15
-      ],
-      "deep_entry_zone": [
-        618.03,
-        635.25
-      ],
-      "breakout_trigger": 661.64,
-      "stop_reference": 606.96,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.3,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 9,
-      "ticker": "LITE",
-      "buy_now_score": 55.5,
-      "price": 557.22,
-      "atr14": 57.79,
-      "rsi14": 44.2,
-      "adx14": 19.9,
-      "sma20": 557.44,
-      "sma50": 745.94,
-      "sma200": 813.33,
-      "supports": [
-        {
-          "level": 524.03,
-          "source": "swing low"
-        },
-        {
-          "level": 456.09,
-          "source": "swing low + 20D low + 60D low"
-        },
-        {
-          "level": 354.97,
-          "source": "ATR fallback"
-        }
-      ],
-      "entry_zone": [
-        503.81,
-        544.25
-      ],
-      "deep_entry_zone": [
-        435.87,
-        476.31
-      ],
-      "breakout_trigger": 684.45,
-      "stop_reference": 409.86,
-      "stance": "Prefer pullback into first support",
-      "distance_to_support_pct": 6.3,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 10,
+      "rank": 11,
       "ticker": "SPCX",
-      "buy_now_score": 53.2,
-      "price": 135.13,
-      "atr14": 7.74,
-      "rsi14": 48.2,
-      "adx14": 17.8,
-      "sma20": 136.01,
-      "sma50": 144.16,
+      "buy_now_score": 52.5,
+      "price": 137.98,
+      "atr14": 7.8,
+      "rsi14": 50.7,
+      "adx14": 17.6,
+      "sma20": 135.76,
+      "sma50": 143.94,
       "sma200": null,
       "supports": [
         {
-          "level": 134.5,
-          "source": "swing low"
+          "level": 135.76,
+          "source": "20DMA + swing low"
         },
         {
           "level": 126.88,
@@ -509,31 +549,31 @@
         }
       ],
       "entry_zone": [
-        131.79,
-        137.21
+        133.03,
+        138.49
       ],
       "deep_entry_zone": [
-        124.17,
-        129.59
+        124.15,
+        129.61
       ],
-      "breakout_trigger": 148.37,
-      "stop_reference": 120.69,
+      "breakout_trigger": 148.38,
+      "stop_reference": 120.64,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.5,
+      "distance_to_support_pct": 1.6,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "ticker": "GEV",
       "buy_now_score": 52.4,
-      "price": 739.55,
-      "atr14": 50.14,
-      "rsi14": 42.8,
-      "adx14": 24.1,
-      "sma20": 771.08,
-      "sma50": 856.77,
-      "sma200": 948.58,
+      "price": 741.49,
+      "atr14": 47.98,
+      "rsi14": 43.0,
+      "adx14": 23.8,
+      "sma20": 768.31,
+      "sma50": 852.36,
+      "sma200": 947.9,
       "supports": [
         {
           "level": 716.38,
@@ -544,276 +584,236 @@
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 564.07,
+          "level": 573.56,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        698.83,
-        733.93
+        699.59,
+        733.17
       ],
       "deep_entry_zone": [
-        674.17,
-        709.27
+        674.93,
+        708.51
       ],
-      "breakout_trigger": 874.94,
-      "stop_reference": 651.61,
+      "breakout_trigger": 874.73,
+      "stop_reference": 653.34,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 3.2,
+      "distance_to_support_pct": 3.5,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 12,
-      "ticker": "AMZN",
-      "buy_now_score": 51.5,
-      "price": 259.43,
-      "atr14": 9.02,
-      "rsi14": 51.8,
-      "adx14": 8.2,
-      "sma20": 258.83,
-      "sma50": 256.18,
-      "sma200": 247.97,
-      "supports": [
-        {
-          "level": 258.83,
-          "source": "20DMA + 6M Fib 0.500 + 50DMA"
-        },
-        {
-          "level": 254.0,
-          "source": "swing low"
-        },
-        {
-          "level": 249.1,
-          "source": "6M Fib 0.618"
-        }
-      ],
-      "entry_zone": [
-        255.67,
-        261.99
-      ],
-      "deep_entry_zone": [
-        250.84,
-        257.16
-      ],
-      "breakout_trigger": 276.24,
-      "stop_reference": 246.79,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.2,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 13,
-      "ticker": "PANW",
-      "buy_now_score": 50.7,
-      "price": 471.11,
-      "atr14": 25.55,
-      "rsi14": 72.7,
-      "adx14": 25.6,
-      "sma20": 373.31,
-      "sma50": 374.03,
-      "sma200": 295.11,
+      "ticker": "AMZN",
+      "buy_now_score": 51.8,
+      "price": 257.55,
+      "atr14": 8.85,
+      "rsi14": 50.3,
+      "adx14": 8.0,
+      "sma20": 258.16,
+      "sma50": 256.39,
+      "sma200": 248.21,
       "supports": [
         {
-          "level": 427.71,
+          "level": 256.39,
+          "source": "50DMA + 6M Fib 0.500 + swing low"
+        },
+        {
+          "level": 252.33,
+          "source": "swing low + 6M Fib 0.618"
+        },
+        {
+          "level": 248.21,
+          "source": "200DMA"
+        }
+      ],
+      "entry_zone": [
+        253.29,
+        259.49
+      ],
+      "deep_entry_zone": [
+        249.23,
+        255.43
+      ],
+      "breakout_trigger": 275.76,
+      "stop_reference": 245.25,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 0.5,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 14,
+      "ticker": "PANW",
+      "buy_now_score": 51.3,
+      "price": 455.87,
+      "atr14": 25.15,
+      "rsi14": 67.2,
+      "adx14": 26.6,
+      "sma20": 379.79,
+      "sma50": 375.38,
+      "sma200": 296.68,
+      "supports": [
+        {
+          "level": 428.58,
           "source": "6M Fib 0.236"
         },
         {
-          "level": 395.8,
-          "source": "swing low + 6M Fib 0.382"
+          "level": 396.0,
+          "source": "6M Fib 0.382 + swing low"
         },
         {
-          "level": 374.03,
+          "level": 379.79,
+          "source": "20DMA"
+        }
+      ],
+      "entry_zone": [
+        419.78,
+        437.38
+      ],
+      "deep_entry_zone": [
+        387.2,
+        404.8
+      ],
+      "breakout_trigger": 483.75,
+      "stop_reference": 375.88,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 6.4,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 15,
+      "ticker": "CRWD",
+      "buy_now_score": 48.9,
+      "price": 246.37,
+      "atr14": 16.68,
+      "rsi14": 52.7,
+      "adx14": 14.6,
+      "sma20": 234.0,
+      "sma50": 243.92,
+      "sma200": 184.38,
+      "supports": [
+        {
+          "level": 243.92,
+          "source": "50DMA + swing low + 6M Fib 0.382"
+        },
+        {
+          "level": 234.0,
+          "source": "20DMA + swing low"
+        },
+        {
+          "level": 223.62,
+          "source": "6M Fib 0.500"
+        }
+      ],
+      "entry_zone": [
+        238.08,
+        249.76
+      ],
+      "deep_entry_zone": [
+        228.16,
+        239.84
+      ],
+      "breakout_trigger": 280.04,
+      "stop_reference": 220.65,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 1.0,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 16,
+      "ticker": "AVAV",
+      "buy_now_score": 47.7,
+      "price": 140.05,
+      "atr14": 9.33,
+      "rsi14": 67.6,
+      "adx14": 26.2,
+      "sma20": 104.58,
+      "sma50": 117.88,
+      "sma200": 161.51,
+      "supports": [
+        {
+          "level": 138.31,
+          "source": "swing low"
+        },
+        {
+          "level": 131.47,
+          "source": "6M Fib 0.618"
+        },
+        {
+          "level": 117.88,
           "source": "50DMA"
         }
       ],
       "entry_zone": [
-        418.77,
-        436.65
+        135.05,
+        141.57
       ],
       "deep_entry_zone": [
-        386.86,
-        404.74
+        128.21,
+        134.73
       ],
-      "breakout_trigger": 478.56,
-      "stop_reference": 375.36,
-      "stance": "Extended \u2014 avoid chasing; wait for support",
-      "distance_to_support_pct": 10.1,
+      "breakout_trigger": 128.6,
+      "stop_reference": 124.01,
+      "stance": "Breakout active \u2014 prefer retest/hold rather than chase",
+      "distance_to_support_pct": 1.3,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
-      "rank": 14,
-      "ticker": "CRWD",
-      "buy_now_score": 48.9,
-      "price": 257.23,
-      "atr14": 17.05,
-      "rsi14": 57.1,
-      "adx14": 15.5,
-      "sma20": 232.97,
-      "sma50": 244.24,
-      "sma200": 183.59,
-      "supports": [
-        {
-          "level": 256.78,
-          "source": "6M Fib 0.236"
-        },
-        {
-          "level": 246.51,
-          "source": "swing low + 50DMA"
-        },
-        {
-          "level": 238.09,
-          "source": "6M Fib 0.382"
-        }
-      ],
-      "entry_zone": [
-        250.81,
-        262.75
-      ],
-      "deep_entry_zone": [
-        240.54,
-        252.48
-      ],
-      "breakout_trigger": 280.08,
-      "stop_reference": 232.87,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.2,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 15,
-      "ticker": "AVAV",
-      "buy_now_score": 48.1,
-      "price": 104.64,
-      "atr14": 7.15,
-      "rsi14": 47.3,
-      "adx14": 25.5,
-      "sma20": 103.75,
-      "sma50": 117.94,
-      "sma200": 162.12,
-      "supports": [
-        {
-          "level": 103.75,
-          "source": "20DMA"
-        },
-        {
-          "level": 100.4,
-          "source": "swing low"
-        },
-        {
-          "level": 86.2,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        101.25,
-        106.25
-      ],
-      "deep_entry_zone": [
-        97.9,
-        102.9
-      ],
-      "breakout_trigger": 129.23,
-      "stop_reference": 94.68,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 0.9,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "ticker": "AAOI",
       "buy_now_score": 47.0,
-      "price": 35.22,
-      "atr14": 5.62,
-      "rsi14": 33.4,
-      "adx14": 34.7,
-      "sma20": 42.4,
-      "sma50": 67.73,
-      "sma200": 114.54,
+      "price": 37.02,
+      "atr14": 5.4,
+      "rsi14": 36.2,
+      "adx14": 34.4,
+      "sma20": 41.84,
+      "sma50": 66.46,
+      "sma200": 114.44,
       "supports": [
         {
           "level": 33.67,
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 21.18,
+          "level": 23.53,
           "source": "ATR fallback"
         },
         {
-          "level": 15.56,
+          "level": 18.13,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        31.7,
-        35.64
+        31.78,
+        35.56
       ],
       "deep_entry_zone": [
-        19.21,
-        23.15
+        21.64,
+        25.42
       ],
-      "breakout_trigger": 58.5,
-      "stop_reference": 16.69,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 4.6,
+      "breakout_trigger": 58.48,
+      "stop_reference": 19.21,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 9.9,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 17,
-      "ticker": "DRAM",
-      "buy_now_score": 45.8,
-      "price": 39.82,
-      "atr14": 3.19,
-      "rsi14": 46.1,
-      "adx14": 23.2,
-      "sma20": 40.03,
-      "sma50": 46.85,
-      "sma200": null,
-      "supports": [
-        {
-          "level": 38.66,
-          "source": "swing low"
-        },
-        {
-          "level": 37.05,
-          "source": "swing low"
-        },
-        {
-          "level": 33.32,
-          "source": "swing low"
-        }
-      ],
-      "entry_zone": [
-        37.54,
-        39.78
-      ],
-      "deep_entry_zone": [
-        35.93,
-        38.17
-      ],
-      "breakout_trigger": 46.2,
-      "stop_reference": 34.5,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 3.0,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 18,
       "ticker": "APLD",
-      "buy_now_score": 45.3,
-      "price": 12.92,
-      "atr14": 1.69,
-      "rsi14": 40.6,
-      "adx14": 26.0,
-      "sma20": 14.46,
-      "sma50": 18.07,
-      "sma200": 28.71,
+      "buy_now_score": 44.4,
+      "price": 13.05,
+      "atr14": 1.63,
+      "rsi14": 41.1,
+      "adx14": 25.6,
+      "sma20": 14.28,
+      "sma50": 17.82,
+      "sma200": 28.62,
       "supports": [
         {
           "level": 12.26,
@@ -824,79 +824,79 @@
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 7.0,
+          "level": 7.36,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        11.67,
-        12.85
+        11.69,
+        12.83
       ],
       "deep_entry_zone": [
-        10.72,
-        11.9
+        10.74,
+        11.88
       ],
-      "breakout_trigger": 18.77,
-      "stop_reference": 9.96,
+      "breakout_trigger": 18.76,
+      "stop_reference": 10.01,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 5.4,
+      "distance_to_support_pct": 6.4,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 19,
       "ticker": "KTOS",
-      "buy_now_score": 41.9,
-      "price": 30.47,
-      "atr14": 1.9,
-      "rsi14": 41.1,
-      "adx14": 39.6,
-      "sma20": 31.2,
-      "sma50": 36.69,
-      "sma200": 54.94,
+      "buy_now_score": 43.1,
+      "price": 32.76,
+      "atr14": 1.93,
+      "rsi14": 49.4,
+      "adx14": 37.8,
+      "sma20": 31.0,
+      "sma50": 36.49,
+      "sma200": 54.65,
       "supports": [
+        {
+          "level": 31.57,
+          "source": "swing low + 20DMA"
+        },
         {
           "level": 29.25,
           "source": "swing low"
         },
         {
           "level": 26.83,
-          "source": "swing low + 20D low + 60D low"
-        },
-        {
-          "level": 23.83,
-          "source": "ATR fallback"
+          "source": "swing low"
         }
       ],
       "entry_zone": [
-        28.59,
-        29.91
+        30.9,
+        32.24
       ],
       "deep_entry_zone": [
-        26.17,
-        27.49
+        28.58,
+        29.92
       ],
-      "breakout_trigger": 38.32,
-      "stop_reference": 25.31,
+      "breakout_trigger": 38.03,
+      "stop_reference": 27.71,
       "stance": "Prefer pullback into first support",
-      "distance_to_support_pct": 4.2,
+      "distance_to_support_pct": 3.8,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 20,
       "ticker": "CEG",
-      "buy_now_score": 41.4,
-      "price": 240.12,
-      "atr14": 12.25,
-      "rsi14": 42.7,
+      "buy_now_score": 41.1,
+      "price": 242.32,
+      "atr14": 11.88,
+      "rsi14": 43.9,
       "adx14": 13.4,
-      "sma20": 256.03,
-      "sma50": 262.79,
-      "sma200": 275.48,
+      "sma20": 254.78,
+      "sma50": 262.36,
+      "sma200": 275.14,
       "supports": [
         {
-          "level": 236.81,
+          "level": 236.8,
           "source": "swing low"
         },
         {
@@ -904,76 +904,76 @@
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 197.24,
+          "level": 200.74,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        232.52,
-        241.1
+        232.64,
+        240.96
       ],
       "deep_entry_zone": [
-        226.66,
-        235.24
+        226.79,
+        235.11
       ],
-      "breakout_trigger": 285.76,
-      "stop_reference": 221.15,
+      "breakout_trigger": 285.72,
+      "stop_reference": 221.45,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 1.4,
+      "distance_to_support_pct": 2.3,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 21,
       "ticker": "RKLB",
-      "buy_now_score": 41.3,
-      "price": 57.14,
-      "atr14": 4.56,
-      "rsi14": 52.0,
-      "adx14": 17.8,
-      "sma20": 55.43,
-      "sma50": 58.1,
-      "sma200": 76.75,
+      "buy_now_score": 40.7,
+      "price": 58.06,
+      "atr14": 4.44,
+      "rsi14": 53.2,
+      "adx14": 16.9,
+      "sma20": 55.2,
+      "sma50": 57.87,
+      "sma200": 76.69,
       "supports": [
         {
-          "level": 55.43,
+          "level": 57.87,
+          "source": "50DMA"
+        },
+        {
+          "level": 55.2,
           "source": "20DMA"
         },
         {
           "level": 52.91,
           "source": "swing low"
-        },
-        {
-          "level": 49.69,
-          "source": "swing low"
         }
       ],
       "entry_zone": [
-        53.83,
-        57.03
+        56.32,
+        59.42
       ],
       "deep_entry_zone": [
-        51.31,
-        54.51
+        53.65,
+        56.75
       ],
-      "breakout_trigger": 68.72,
-      "stop_reference": 49.26,
+      "breakout_trigger": 68.7,
+      "stop_reference": 51.65,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 3.1,
+      "distance_to_support_pct": 0.3,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 22,
       "ticker": "NBIS",
-      "buy_now_score": 37.8,
-      "price": 92.54,
-      "atr14": 13.8,
-      "rsi14": 39.4,
-      "adx14": 28.4,
-      "sma20": 104.76,
-      "sma50": 153.0,
-      "sma200": 179.8,
+      "buy_now_score": 38.0,
+      "price": 100.11,
+      "atr14": 13.41,
+      "rsi14": 43.1,
+      "adx14": 27.1,
+      "sma20": 103.06,
+      "sma50": 150.25,
+      "sma200": 179.79,
       "supports": [
         {
           "level": 89.42,
@@ -984,116 +984,116 @@
           "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 44.22,
+          "level": 53.18,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        84.59,
-        94.25
+        84.73,
+        94.11
       ],
       "deep_entry_zone": [
-        75.84,
-        85.5
+        75.98,
+        85.36
       ],
-      "breakout_trigger": 161.59,
-      "stop_reference": 69.63,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 3.5,
+      "breakout_trigger": 161.55,
+      "stop_reference": 69.94,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 12.0,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 23,
+      "ticker": "MP",
+      "buy_now_score": 37.3,
+      "price": 38.73,
+      "atr14": 2.68,
+      "rsi14": 51.3,
+      "adx14": 19.6,
+      "sma20": 37.21,
+      "sma50": 39.53,
+      "sma200": 51.85,
+      "supports": [
+        {
+          "level": 38.6,
+          "source": "swing low"
+        },
+        {
+          "level": 37.21,
+          "source": "20DMA + swing low"
+        },
+        {
+          "level": 35.58,
+          "source": "swing low"
+        }
+      ],
+      "entry_zone": [
+        37.66,
+        39.54
+      ],
+      "deep_entry_zone": [
+        36.27,
+        38.15
+      ],
+      "breakout_trigger": 42.24,
+      "stop_reference": 35.06,
+      "stance": "Near support \u2014 starter entry acceptable",
+      "distance_to_support_pct": 0.3,
+      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
+      "series_as_of": "2026-12-09"
+    },
+    {
+      "rank": 24,
       "ticker": "IREN",
-      "buy_now_score": 37.1,
-      "price": 13.35,
-      "atr14": 2.11,
-      "rsi14": 35.6,
-      "adx14": 46.0,
-      "sma20": 15.51,
-      "sma50": 24.35,
-      "sma200": 40.2,
+      "buy_now_score": 37.2,
+      "price": 14.29,
+      "atr14": 2.03,
+      "rsi14": 39.1,
+      "adx14": 44.9,
+      "sma20": 15.24,
+      "sma50": 23.81,
+      "sma200": 40.04,
       "supports": [
         {
           "level": 12.68,
           "source": "swing low"
         },
         {
-          "level": 11.34,
-          "source": "20D low + 60D low + swing low"
+          "level": 11.75,
+          "source": "swing low + 20D low + 60D low"
         },
         {
-          "level": 5.97,
+          "level": 7.18,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        11.94,
-        13.42
+        11.97,
+        13.39
       ],
       "deep_entry_zone": [
-        10.6,
-        12.08
+        11.04,
+        12.46
       ],
-      "breakout_trigger": 22.52,
-      "stop_reference": 9.65,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 5.3,
+      "breakout_trigger": 21.96,
+      "stop_reference": 10.12,
+      "stance": "Prefer pullback into first support",
+      "distance_to_support_pct": 12.7,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
-    },
-    {
-      "rank": 24,
-      "ticker": "MP",
-      "buy_now_score": 36.7,
-      "price": 36.45,
-      "atr14": 2.61,
-      "rsi14": 45.2,
-      "adx14": 21.1,
-      "sma20": 37.1,
-      "sma50": 39.66,
-      "sma200": 51.95,
-      "supports": [
-        {
-          "level": 35.58,
-          "source": "swing low"
-        },
-        {
-          "level": 33.57,
-          "source": "swing low + 20D low"
-        },
-        {
-          "level": 31.9,
-          "source": "60D low"
-        }
-      ],
-      "entry_zone": [
-        34.66,
-        36.5
-      ],
-      "deep_entry_zone": [
-        32.65,
-        34.49
-      ],
-      "breakout_trigger": 42.23,
-      "stop_reference": 31.48,
-      "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 2.4,
-      "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     },
     {
       "rank": 25,
       "ticker": "SOXL",
-      "buy_now_score": 26.8,
-      "price": 32.65,
-      "atr14": 9.32,
-      "rsi14": 37.1,
-      "adx14": 33.5,
-      "sma20": 44.64,
-      "sma50": 82.74,
-      "sma200": 122.2,
+      "buy_now_score": 30.5,
+      "price": 36.05,
+      "atr14": 8.97,
+      "rsi14": 39.7,
+      "adx14": 33.0,
+      "sma20": 43.64,
+      "sma50": 80.52,
+      "sma200": 122.04,
       "supports": [
         {
           "level": 31.6,
@@ -1104,24 +1104,24 @@
           "source": "20D low + 60D low + swing low"
         },
         {
-          "level": 0.02,
+          "level": 4.67,
           "source": "ATR fallback"
         }
       ],
       "entry_zone": [
-        28.34,
-        34.86
+        28.46,
+        34.74
       ],
       "deep_entry_zone": [
-        21.35,
-        27.87
+        21.47,
+        27.75
       ],
-      "breakout_trigger": 70.66,
-      "stop_reference": 17.15,
+      "breakout_trigger": 70.63,
+      "stop_reference": 17.44,
       "stance": "Near support \u2014 starter entry acceptable",
-      "distance_to_support_pct": 3.3,
+      "distance_to_support_pct": 14.1,
       "method": "Support confluence from 20/50/200DMA, 20D/60D lows, recent swing lows, 6M Fibonacci retracements, ATR spacing; entry zones are \u00b10.35 ATR around support.",
-      "series_as_of": "2026-12-08"
+      "series_as_of": "2026-12-09"
     }
   ],
   "errors": []

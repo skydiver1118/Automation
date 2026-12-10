@@ -1,36 +1,46 @@
 {
-  "latest_date": "2026-12-08",
+  "latest_date": "2026-12-09",
   "transitions": [
     {
+      "ticker": "AVAV",
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
+      "from": "Moderately bearish",
+      "to": "Moderately bullish",
+      "from_score": 42,
+      "to_score": 61,
+      "direction": "bearish_to_bullish"
+    },
+    {
       "ticker": "CEG",
-      "date": "2026-12-08",
-      "previous_date": "2026-12-07",
-      "from": "Moderately bullish",
-      "to": "Mixed / neutral",
-      "from_score": 56,
-      "to_score": 50,
-      "direction": "bullish_to_neutral"
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
+      "from": "Mixed / neutral",
+      "to": "Moderately bearish",
+      "from_score": 50,
+      "to_score": 44,
+      "direction": "neutral_to_bearish"
     },
     {
-      "ticker": "NVDA",
-      "date": "2026-12-08",
-      "previous_date": "2026-12-07",
-      "from": "Moderately bullish",
-      "to": "Mixed / neutral",
-      "from_score": 58,
-      "to_score": 50,
-      "direction": "bullish_to_neutral"
-    },
-    {
-      "ticker": "RKLB",
-      "date": "2026-12-08",
-      "previous_date": "2026-12-07",
+      "ticker": "DRAM",
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
       "from": "Moderately bearish",
       "to": "Mixed / neutral",
-      "from_score": 39,
+      "from_score": 33,
       "to_score": 50,
       "direction": "bearish_to_neutral"
+    },
+    {
+      "ticker": "MRVL",
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
+      "from": "Mixed / neutral",
+      "to": "Moderately bullish",
+      "from_score": 53,
+      "to_score": 62,
+      "direction": "neutral_to_bullish"
     }
   ],
-  "all_transition_count": 233
+  "all_transition_count": 237
 }
