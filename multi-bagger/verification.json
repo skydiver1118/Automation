@@ -10,10 +10,10 @@
   "removals": [],
   "research_values_reconciled": 30,
   "unverified_official_scores_withheld": true,
-  "market_session_date": "2026-12-08",
+  "market_session_date": "2026-12-09",
   "research_data_collected_at": "2026-09-06T21:07:21.800209+00:00",
-  "watchlist_recorded_at": "2026-12-08T23:52:32+00:00",
-  "snapshot_sha256": "6803f50e545f0a1c8ae3a335229cd2aa9ee1359f68ac3a8b3e0eaed13e1fe2f1",
+  "watchlist_recorded_at": "2026-12-10T03:51:15+00:00",
+  "snapshot_sha256": "f693c4a38e26b899e6b6dbd7e53e8aef33a11057b8acdb225e8c4d4bf7354a7a",
   "legacy_snapshots_sha256": {
     "2026-09-03.json": "70e71eb9fa15b42860d9f692816bce1416558a17d4ffd9c6f65c4a5ad0929751",
     "2026-09-04.json": "1bf8bb14f56fd87eb10ea9afa59c131b474a10dac5725947b323775a4ad1a947"
@@ -29,10 +29,10 @@
   "candidate_count": 22,
   "candidate_first": true,
   "automatic_swaps": false,
-  "monitoring_id": "2026-12-08T235232Z-daily",
+  "monitoring_id": "2026-12-10T035115Z-daily",
   "registry_sha256": "6a0b3c42d9a71334d7d8c9e7acff99d58c902ed12fd145c0f080b2d51fd3fa59",
-  "monitoring_sha256": "6803f50e545f0a1c8ae3a335229cd2aa9ee1359f68ac3a8b3e0eaed13e1fe2f1",
-  "monitoring_history_count": 78,
+  "monitoring_sha256": "f693c4a38e26b899e6b6dbd7e53e8aef33a11057b8acdb225e8c4d4bf7354a7a",
+  "monitoring_history_count": 79,
   "audit_reviewed_at": "2026-09-07T01:58:22+00:00",
   "refresh_kind": "daily",
   "action_members": [
@@ -92,9 +92,9 @@
     "methodology": "MB_5X_FEASIBILITY_SHADOW_V2_2",
     "mode": "shadow_only",
     "artifact": "./v22/latest.json",
-    "artifact_sha256": "dcfd62f8d29cad5e03f7d46943399b086490d822f72558b373df0a66832fc3b4",
-    "source_snapshot_sha256": "6803f50e545f0a1c8ae3a335229cd2aa9ee1359f68ac3a8b3e0eaed13e1fe2f1",
-    "run_id": "fc87ba7fa52646a50893249c",
+    "artifact_sha256": "31e72cffca5acead49620331758258722695bff4b35c94117bd680bd306f99a2",
+    "source_snapshot_sha256": "f693c4a38e26b899e6b6dbd7e53e8aef33a11057b8acdb225e8c4d4bf7354a7a",
+    "run_id": "8d47a526c935693c7f78c6de",
     "counts": {
       "members": 32,
       "action": 10,
@@ -106,13 +106,13 @@
     "production_rank_effect": false,
     "calibration_status": "blocked_not_calibrated",
     "last_refresh_attempt": {
-      "at": "2026-12-08T23:52:32+00:00",
+      "at": "2026-12-10T03:51:15+00:00",
       "status": "success_with_disclosed_gaps",
       "mode": "daily",
       "errors": {
-        "ZETA": "ValueError: Insufficient/exact-session price data"
+        "HUBB": "ValueError: Insufficient/exact-session price data"
       }
     }
   },
-  "built_at": "2026-12-08T23:52:49+00:00"
+  "built_at": "2026-12-10T03:51:36+00:00"
 }

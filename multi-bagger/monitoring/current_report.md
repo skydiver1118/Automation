@@ -1,20 +1,20 @@
 # Multi Bagger Action 10 + Candidates
 
-Recorded: 2026-12-08T23:52:32+00:00
+Recorded: 2026-12-10T03:51:15+00:00
 Research scores, not calibrated fivefold-return probabilities. Each row preserves its own market and source-review dates.
 
 | Tier | Rank | Ticker | Price | Market date | MB screen | E&V screen | Technical | Evidence status |
 |---|---:|---|---:|---|---:|---:|---:|---|
-| action | 1 | ETN | 329.0199890136719 | 2026-12-08 | 74.8 | 59.9 | 37.7 | provisional_with_explicit_gaps |
-| action | 2 | ZETA | 33.540000915527344 | 2026-12-07 | 73.9 | 76.1 | 68.4 | provisional_with_explicit_gaps |
+| action | 1 | ETN | 336.55999755859375 | 2026-12-09 | 74.7 | 59.5 | 41.7 | provisional_with_explicit_gaps |
+| action | 2 | ZETA | 34.83000183105469 | 2026-12-09 | 73.8 | 75.6 | 78.6 | provisional_with_explicit_gaps |
 | action | 3 | HUBB | 433.17999267578125 | 2026-12-08 | 70.6 | 60.6 | 45.9 | provisional_with_explicit_gaps |
-| action | 4 | CRMD | 5.53000020980835 | 2026-12-08 | 69.8 | 69.4 | 51.7 | provisional_with_explicit_gaps |
-| action | 5 | VST | 131.0500030517578 | 2026-12-08 | 69.1 | 65.4 | 56.9 | provisional_with_explicit_gaps |
-| action | 6 | AXTI | 33.36000061035156 | 2026-12-08 | 65.4 | 59.0 | 30.0 | provisional_with_explicit_gaps |
-| action | 7 | KTOS | 30.469999313354492 | 2026-12-08 | 63.2 | 47.2 | 34.1 | provisional_with_explicit_gaps |
-| action | 8 | AVAV | 104.63999938964844 | 2026-12-08 | 60.5 | 48.2 | 50.7 | provisional_with_explicit_gaps |
-| action | 9 | EVLV | 4.860000133514404 | 2026-12-08 | 59.0 | 54.5 | 68.8 | provisional_with_explicit_gaps |
-| action | 10 | BKSY | 16.06999969482422 | 2026-12-08 | 58.2 | 49.0 | 18.2 | provisional_with_explicit_gaps |
+| action | 4 | CRMD | 5.650000095367432 | 2026-12-09 | 69.8 | 69.4 | 53.4 | provisional_with_explicit_gaps |
+| action | 5 | VST | 137.0399932861328 | 2026-12-09 | 68.9 | 65.1 | 60.9 | provisional_with_explicit_gaps |
+| action | 6 | AXTI | 34.619998931884766 | 2026-12-09 | 65.3 | 58.5 | 30.9 | provisional_with_explicit_gaps |
+| action | 7 | KTOS | 32.7599983215332 | 2026-12-09 | 62.9 | 45.9 | 47.3 | provisional_with_explicit_gaps |
+| action | 8 | AVAV | 140.0500030517578 | 2026-12-09 | 59.8 | 46.0 | 72.9 | provisional_with_explicit_gaps |
+| action | 9 | EVLV | 5.110000133514404 | 2026-12-09 | 58.9 | 53.7 | 70.5 | provisional_with_explicit_gaps |
+| action | 10 | BKSY | 16.809999465942383 | 2026-12-09 | 58.1 | 48.4 | 23.7 | provisional_with_explicit_gaps |
 | candidate | 1 | AMPX | 7.329999923706055 | 2026-12-04 | 55.7 | 17.2 | 48.4 | provisional_with_explicit_gaps |
 | candidate | 2 | NBIS | 101.6500015258789 | 2026-12-04 | 54.0 | 53.1 | 30.1 | provisional_with_explicit_gaps |
 | candidate | 3 | RGTI | 10.675000190734863 | 2026-12-04 | 53.3 | 7.6 | 54.7 | provisional_with_explicit_gaps |
@@ -50,16 +50,16 @@ Audit: ./evidence_audit/2026-09-06/ETN.json. Reviewed: 2026-09-07T01:58:22+00:00
 Audit: ./evidence_audit/2026-09-06/ZETA.json. Reviewed: 2026-09-07T01:58:22+00:00
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
-- ValueError: Insufficient/exact-session price data
-- Latest market refresh failed; retained values keep their original dates.
+- New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## HUBB — provisional_with_explicit_gaps
 Audit: ./evidence_audit/2026-09-06/HUBB.json. Reviewed: 2026-09-07T01:58:22+00:00
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
-- New filed disclosure requires source review
-- New financial period; audited statement bridge not yet updated
+- ValueError: Insufficient/exact-session price data
+- Latest market refresh failed; retained values keep their original dates.
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## CRMD — provisional_with_explicit_gaps
