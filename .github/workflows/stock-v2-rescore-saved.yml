@@ -1,12 +1,8 @@
 name: Stock V2 audited saved-session rescore
 
+# Retired. Stock V2 now runs privately. Keep the job disabled on manual runs too.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/stock-v2-rescore-saved.yml'
-      - 'stock-project-v2/rescore_saved.py'
 
 permissions:
   contents: write
@@ -17,6 +13,7 @@ concurrency:
 
 jobs:
   rescore:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

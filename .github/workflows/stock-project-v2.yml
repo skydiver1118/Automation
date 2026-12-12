@@ -1,34 +1,8 @@
 name: Stock Project V2 Daily
 
+# Retired. Stock V2 now runs privately. Keep the job disabled on manual runs too.
 on:
-  schedule:
-    - cron: '30 20 * * 1-5'
-    - cron: '30 21 * * 1-5'
-    # One bounded catch-up after Yahoo's observed late-evening daily-bar gap.
-    # Tue-Sat UTC is the preceding Mon-Fri session in New York (21:30/22:30).
-    - cron: '30 2 * * 2-6'
   workflow_dispatch:
-  push:
-    # Review branches must not publish to the shared production gh-pages branch.
-    branches: [main]
-    paths:
-      - '.github/workflows/stock-project-v2.yml'
-      - 'stock-project-v2/config.json'
-      - 'stock-project-v2/run_v2.py'
-      - 'stock-project-v2/signal_policy.py'
-      - 'stock-project-v2/materialize_decisions.py'
-      - 'stock-project-v2/build_canonical.py'
-      - 'stock-project-v2/apply_decision_model.py'
-      - 'stock-project-v2/enhance_dashboard.py'
-      - 'stock-project-v2/dashboard.py'
-      - 'stock-project-v2/investment_dashboard.py'
-      - 'stock-project-v2/assets/**'
-      - 'stock-project-v2/tests/test_investment_dashboard.py'
-      - 'stock-project-v2/tests/test_price_refresh.py'
-      - 'stock-project-v2/entry_support.py'
-      - 'stock-project-v2/add_metric_comments.py'
-      - 'stock-project-v2/sentiment_transitions.py'
-      - 'stock-project-v2/ensure_universe_rows.py'
 
 permissions:
   contents: write
@@ -39,6 +13,7 @@ concurrency:
 
 jobs:
   rank:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
