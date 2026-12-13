@@ -1,42 +1,42 @@
 # Multi Bagger Action 10 + Candidates
 
-Recorded: 2026-12-11T06:18:47+00:00
+Recorded: 2026-12-13T05:25:46+00:00
 Research scores, not calibrated fivefold-return probabilities. Each row preserves its own market and source-review dates.
 
 | Tier | Rank | Ticker | Price | Market date | MB screen | E&V screen | Technical | Evidence status |
 |---|---:|---|---:|---|---:|---:|---:|---|
-| action | 1 | ETN | 319.92999267578125 | 2026-12-10 | 74.9 | 60.3 | 33.1 | provisional_with_explicit_gaps |
-| action | 2 | ZETA | 34.09000015258789 | 2026-12-10 | 73.8 | 75.9 | 67.8 | provisional_with_explicit_gaps |
-| action | 3 | HUBB | 433.17999267578125 | 2026-12-08 | 70.6 | 60.6 | 45.9 | provisional_with_explicit_gaps |
-| action | 4 | CRMD | 5.199999809265137 | 2026-12-10 | 69.8 | 69.7 | 40.9 | provisional_with_explicit_gaps |
-| action | 5 | VST | 131.6199951171875 | 2026-12-10 | 69.0 | 65.8 | 59.0 | provisional_with_explicit_gaps |
-| action | 6 | AXTI | 32.66999816894531 | 2026-12-10 | 65.4 | 59.2 | 30.3 | provisional_with_explicit_gaps |
-| action | 7 | KTOS | 32.93000030517578 | 2026-12-10 | 62.9 | 45.8 | 49.2 | provisional_with_explicit_gaps |
-| action | 8 | AVAV | 139.83999633789062 | 2026-12-10 | 59.9 | 46.5 | 70.1 | provisional_with_explicit_gaps |
-| action | 9 | EVLV | 5.070000171661377 | 2026-12-10 | 58.9 | 53.8 | 72.9 | provisional_with_explicit_gaps |
-| action | 10 | BKSY | 16.540000915527344 | 2026-12-10 | 58.1 | 48.6 | 24.6 | provisional_with_explicit_gaps |
-| candidate | 1 | AMPX | 7.329999923706055 | 2026-12-04 | 55.7 | 17.2 | 48.4 | provisional_with_explicit_gaps |
-| candidate | 2 | NBIS | 101.6500015258789 | 2026-12-04 | 54.0 | 53.1 | 30.1 | provisional_with_explicit_gaps |
-| candidate | 3 | RGTI | 10.675000190734863 | 2026-12-04 | 53.3 | 7.6 | 54.7 | provisional_with_explicit_gaps |
-| candidate | 4 | SSII | 1.440000057220459 | 2026-12-04 | 52.1 | 36.7 | 39.0 | provisional_with_explicit_gaps |
-| candidate | 5 | IREN | 14.479999542236328 | 2026-12-04 | 51.1 | 57.6 | 27.2 | provisional_with_explicit_gaps |
-| candidate | 6 | TSSI | 4.809999942779541 | 2026-12-04 | 48.3 | 36.8 | 23.4 | provisional_with_explicit_gaps |
-| candidate | 7 | WULF | 11.029999732971191 | 2026-12-04 | 46.3 | 30.4 | 35.4 | provisional_with_explicit_gaps |
-| candidate | None | APLD | 14.489999771118164 | 2026-12-04 | — | — | 36.4 | provisional_with_explicit_gaps |
-| candidate | None | EOSE | 1.690000057220459 | 2026-12-04 | — | — | 46.0 | provisional_with_explicit_gaps |
+| action | 1 | ETN | 320.3699951171875 | 2026-12-11 | 74.9 | 60.3 | 32.8 | provisional_with_explicit_gaps |
+| action | 2 | ZETA | 34.20000076293945 | 2026-12-11 | 73.8 | 75.9 | 73.5 | provisional_with_explicit_gaps |
+| action | 3 | HUBB | 429.44000244140625 | 2026-12-11 | 70.7 | 60.8 | 40.6 | provisional_with_explicit_gaps |
+| action | 4 | CRMD | 5.309999942779541 | 2026-12-11 | 69.8 | 69.6 | 42.7 | provisional_with_explicit_gaps |
+| action | 5 | VST | 125.44999694824219 | 2026-12-11 | 69.2 | 66.5 | 40.0 | provisional_with_explicit_gaps |
+| action | 6 | AXTI | 33.65999984741211 | 2026-12-11 | 65.4 | 58.9 | 31.7 | provisional_with_explicit_gaps |
+| action | 7 | KTOS | 32.40999984741211 | 2026-12-11 | 62.9 | 46.1 | 49.0 | provisional_with_explicit_gaps |
+| action | 8 | AVAV | 135.82000732421875 | 2026-12-11 | 59.9 | 47.5 | 67.5 | provisional_with_explicit_gaps |
+| action | 9 | EVLV | 5.5 | 2026-12-11 | 58.7 | 52.3 | 82.6 | provisional_with_explicit_gaps |
+| action | 10 | BKSY | 16.5 | 2026-12-11 | 58.1 | 48.7 | 22.9 | provisional_with_explicit_gaps |
+| candidate | 1 | AMPX | 7.269999980926514 | 2026-12-11 | 55.7 | 17.3 | 51.2 | provisional_with_explicit_gaps |
+| candidate | 2 | NBIS | 84.29000091552734 | 2026-12-11 | 54.2 | 54.6 | 25.4 | provisional_with_explicit_gaps |
+| candidate | 3 | RGTI | 10.270000457763672 | 2026-12-11 | 53.3 | 7.5 | 50.8 | provisional_with_explicit_gaps |
+| candidate | 4 | SSII | 1.2000000476837158 | 2026-12-11 | 52.4 | 38.4 | 25.8 | provisional_with_explicit_gaps |
+| candidate | 5 | IREN | 12.0600004196167 | 2026-12-11 | 51.2 | 58.3 | 22.2 | provisional_with_explicit_gaps |
+| candidate | 6 | TSSI | 4.269999980926514 | 2026-12-11 | 48.6 | 37.9 | 17.9 | provisional_with_explicit_gaps |
+| candidate | 7 | WULF | 9.239999771118164 | 2026-12-11 | 46.7 | 32.7 | 16.2 | provisional_with_explicit_gaps |
+| candidate | None | APLD | 10.664999961853027 | 2026-12-11 | — | — | 15.5 | provisional_with_explicit_gaps |
+| candidate | None | EOSE | 1.3049999475479126 | 2026-12-11 | — | — | 23.8 | provisional_with_explicit_gaps |
 | candidate | None | FIGR | 26.690000534057617 | 2026-11-27 | — | — | 67.4 | provisional_with_explicit_gaps |
-| candidate | None | GRRR | 6.849999904632568 | 2026-12-04 | — | — | 32.8 | provisional_with_explicit_gaps |
-| candidate | None | LITE | 577.8699951171875 | 2026-12-04 | — | — | 48.8 | provisional_with_explicit_gaps |
-| candidate | None | MU | 727.0800170898438 | 2026-12-04 | — | — | 50.9 | provisional_with_explicit_gaps |
-| candidate | None | OKLO | 19.760000228881836 | 2026-12-04 | — | — | 27.4 | provisional_with_explicit_gaps |
-| candidate | None | POET | 4.300000190734863 | 2026-12-04 | — | — | 35.4 | provisional_with_explicit_gaps |
-| candidate | None | QBTS | 9.510000228881836 | 2026-12-04 | — | — | 52.0 | provisional_with_explicit_gaps |
-| candidate | None | RKLB | 55.93000030517578 | 2026-12-04 | — | — | 54.5 | provisional_with_explicit_gaps |
-| candidate | None | RR | 0.699999988079071 | 2026-12-04 | — | — | 30.2 | provisional_with_explicit_gaps |
-| candidate | None | RZLV | 1.2000000476837158 | 2026-12-04 | — | — | 45.4 | provisional_with_explicit_gaps |
-| candidate | None | SERV | 2.450000047683716 | 2026-12-04 | — | — | 32.6 | provisional_with_explicit_gaps |
-| candidate | None | SMR | 3.559999942779541 | 2026-12-04 | — | — | 23.7 | provisional_with_explicit_gaps |
-| candidate | None | SOUN | 2.9800000190734863 | 2026-12-04 | — | — | 27.6 | provisional_with_explicit_gaps |
+| candidate | None | GRRR | 5.380000114440918 | 2026-12-11 | — | — | 16.7 | provisional_with_explicit_gaps |
+| candidate | None | LITE | 574.780029296875 | 2026-12-11 | — | — | 51.5 | provisional_with_explicit_gaps |
+| candidate | None | MU | 756.75 | 2026-12-11 | — | — | 57.8 | provisional_with_explicit_gaps |
+| candidate | None | OKLO | 18.1299991607666 | 2026-12-11 | — | — | 19.4 | provisional_with_explicit_gaps |
+| candidate | None | POET | 3.9100000858306885 | 2026-12-11 | — | — | 29.2 | provisional_with_explicit_gaps |
+| candidate | None | QBTS | 8.640000343322754 | 2026-12-11 | — | — | 44.5 | provisional_with_explicit_gaps |
+| candidate | None | RKLB | 55.84000015258789 | 2026-12-11 | — | — | 51.5 | provisional_with_explicit_gaps |
+| candidate | None | RR | 0.5600000023841858 | 2026-12-11 | — | — | 21.4 | provisional_with_explicit_gaps |
+| candidate | None | RZLV | 1.1100000143051147 | 2026-12-11 | — | — | 45.4 | provisional_with_explicit_gaps |
+| candidate | None | SERV | 2.0 | 2026-12-11 | — | — | 15.7 | provisional_with_explicit_gaps |
+| candidate | None | SMR | 2.740000009536743 | 2026-12-11 | — | — | 13.4 | provisional_with_explicit_gaps |
+| candidate | None | SOUN | 2.5899999141693115 | 2026-12-11 | — | — | 22.5 | provisional_with_explicit_gaps |
 
 ## ETN — provisional_with_explicit_gaps
 Audit: ./evidence_audit/2026-09-06/ETN.json. Reviewed: 2026-09-07T01:58:22+00:00
@@ -58,8 +58,8 @@ Audit: ./evidence_audit/2026-09-06/ZETA.json. Reviewed: 2026-09-07T01:58:22+00:0
 Audit: ./evidence_audit/2026-09-06/HUBB.json. Reviewed: 2026-09-07T01:58:22+00:00
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
-- ValueError: Insufficient/exact-session price data
-- Latest market refresh failed; retained values keep their original dates.
+- New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## CRMD — provisional_with_explicit_gaps
@@ -126,6 +126,7 @@ Audit: ./evidence_audit/2026-09-06/AMPX.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## NBIS — provisional_with_explicit_gaps
@@ -135,6 +136,8 @@ Audit: ./evidence_audit/2026-09-06/NBIS.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
+- More than 5% economic-share change; reconcile financing/splits/classes
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## RGTI — provisional_with_explicit_gaps
@@ -143,6 +146,7 @@ Audit: ./evidence_audit/2026-09-06/RGTI.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## SSII — provisional_with_explicit_gaps
@@ -151,6 +155,7 @@ Audit: ./evidence_audit/2026-09-06/SSII.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## IREN — provisional_with_explicit_gaps
@@ -160,6 +165,7 @@ Audit: ./evidence_audit/2026-09-06/IREN.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## TSSI — provisional_with_explicit_gaps
@@ -168,6 +174,7 @@ Audit: ./evidence_audit/2026-09-06/TSSI.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## WULF — provisional_with_explicit_gaps
@@ -175,6 +182,7 @@ Audit: ./evidence_audit/2026-09-06/WULF.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 
 ## APLD — provisional_with_explicit_gaps
@@ -187,6 +195,8 @@ Audit: ./evidence_audit/2026-09-06/APLD.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
+- More than 5% economic-share change; reconcile financing/splits/classes
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.
 
@@ -197,6 +207,7 @@ Audit: ./evidence_audit/2026-09-06/EOSE.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Preferred, derivative and subsequent financing claims require continued current-date reconciliation.
 
@@ -208,7 +219,7 @@ Audit: ./evidence_audit/2026-09-06/FIGR.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
-- New filed disclosure requires source review
+- ValueError: Insufficient/exact-session price data
 - Latest market refresh failed; retained values keep their original dates.
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Post-Kiavi full pro forma cash, debt, shares and combined earnings are not reconciled.; Operating-business valuation model is not validated for this finance-company accounting.
@@ -223,6 +234,7 @@ Audit: ./evidence_audit/2026-09-06/GRRR.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: July $125M convertible financing and its net proceeds, derivative/economic claims need a current pro forma reconciliation.; Issuer half-year financials are retained separately. Vendor quarterly allocations are not independently reported quarter measurements.
 
@@ -246,6 +258,7 @@ Audit: ./evidence_audit/2026-09-06/OKLO.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.; Operating-business formula is only a project-stage proxy; probability-adjusted reactor project economics are not valued.
 
@@ -259,6 +272,7 @@ Audit: ./evidence_audit/2026-09-06/POET.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: valuation. Missing factor weight is not reweighted into a comparable headline score.; Gross-profit and valuation coverage are insufficient for a fully populated, comparable MB score.
 
@@ -270,6 +284,7 @@ Audit: ./evidence_audit/2026-09-06/QBTS.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.
 
@@ -281,6 +296,8 @@ Audit: ./evidence_audit/2026-09-06/RKLB.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
+- More than 5% economic-share change; reconcile financing/splits/classes
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.
 
@@ -318,6 +335,7 @@ Audit: ./evidence_audit/2026-09-06/SERV.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Historical quarter sums differ materially from the score-input bridge; classification/restatement mismatch remains visible.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.
 
@@ -330,6 +348,7 @@ Audit: ./evidence_audit/2026-09-06/SMR.json. Reviewed: 2026-09-07T01:58:22+00:00
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: valuation. Missing factor weight is not reweighted into a comparable headline score.; The operating-business screen is a development-stage proxy, not a risk-adjusted commercial-reactor project valuation.
 
@@ -342,6 +361,8 @@ Audit: ./evidence_audit/2026-09-06/SOUN.json. Reviewed: 2026-09-07T01:58:22+00:0
 - Some historical cells are standardized vendor observations, not independently primary-verified values. Per-cell sources are shown.
 - The broader six-pass research programme remains incomplete. A passed input audit is not a fully verified MB score.
 - New filed disclosure requires source review
+- New financial period; audited statement bridge not yet updated
+- More than 5% economic-share change; reconcile financing/splits/classes
 - An audited financial/analyst dependency changed; new evidence review is required.
 - Headline investment scores withheld: Required MB factor input is missing: growth. Missing factor weight is not reweighted into a comparable headline score.; Post-LivePerson combined cash, debt, economic share count and forecast perimeter remain unresolved.
 
