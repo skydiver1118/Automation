@@ -10,10 +10,10 @@
   "removals": [],
   "research_values_reconciled": 30,
   "unverified_official_scores_withheld": true,
-  "market_session_date": "2026-12-11",
+  "market_session_date": "2026-12-14",
   "research_data_collected_at": "2026-09-06T21:07:21.800209+00:00",
-  "watchlist_recorded_at": "2026-12-13T05:25:46+00:00",
-  "snapshot_sha256": "90c06c4055401e7f669e5cac399391a2d283cb90280b3aa40c6d932e9b2f573e",
+  "watchlist_recorded_at": "2026-12-15T10:26:59+00:00",
+  "snapshot_sha256": "2dc433c47a990ebb6e3e2faf3c2607bf16c29c66d83065579a19689779b28ca5",
   "legacy_snapshots_sha256": {
     "2026-09-03.json": "70e71eb9fa15b42860d9f692816bce1416558a17d4ffd9c6f65c4a5ad0929751",
     "2026-09-04.json": "1bf8bb14f56fd87eb10ea9afa59c131b474a10dac5725947b323775a4ad1a947"
@@ -29,12 +29,12 @@
   "candidate_count": 22,
   "candidate_first": true,
   "automatic_swaps": false,
-  "monitoring_id": "2026-12-13T052546Z-weekly",
+  "monitoring_id": "2026-12-15T102659Z-daily",
   "registry_sha256": "6a0b3c42d9a71334d7d8c9e7acff99d58c902ed12fd145c0f080b2d51fd3fa59",
-  "monitoring_sha256": "90c06c4055401e7f669e5cac399391a2d283cb90280b3aa40c6d932e9b2f573e",
-  "monitoring_history_count": 81,
+  "monitoring_sha256": "2dc433c47a990ebb6e3e2faf3c2607bf16c29c66d83065579a19689779b28ca5",
+  "monitoring_history_count": 82,
   "audit_reviewed_at": "2026-09-07T01:58:22+00:00",
-  "refresh_kind": "weekly",
+  "refresh_kind": "daily",
   "action_members": [
     "ETN",
     "ZETA",
@@ -92,9 +92,9 @@
     "methodology": "MB_5X_FEASIBILITY_SHADOW_V2_2",
     "mode": "shadow_only",
     "artifact": "./v22/latest.json",
-    "artifact_sha256": "b0c64349828c89dcf7f49bb46ddc25334d57112fd4f4471d6532d16bb3ea350d",
-    "source_snapshot_sha256": "90c06c4055401e7f669e5cac399391a2d283cb90280b3aa40c6d932e9b2f573e",
-    "run_id": "9bbb564a24c7bbc85808f9d7",
+    "artifact_sha256": "0a1e1f66b9a224f59d6eecf38443d4471723f701b0e644336bb152d823f4b5ae",
+    "source_snapshot_sha256": "2dc433c47a990ebb6e3e2faf3c2607bf16c29c66d83065579a19689779b28ca5",
+    "run_id": "51cccacd638f26ba362a6942",
     "counts": {
       "members": 32,
       "action": 10,
@@ -106,13 +106,11 @@
     "production_rank_effect": false,
     "calibration_status": "blocked_not_calibrated",
     "last_refresh_attempt": {
-      "at": "2026-12-13T05:25:46+00:00",
-      "status": "success_with_disclosed_gaps",
-      "mode": "weekly",
-      "errors": {
-        "FIGR": "ValueError: Insufficient/exact-session price data"
-      }
+      "at": "2026-12-15T10:26:59+00:00",
+      "status": "success",
+      "mode": "daily",
+      "errors": {}
     }
   },
-  "built_at": "2026-12-13T05:26:11+00:00"
+  "built_at": "2026-12-15T10:27:13+00:00"
 }
