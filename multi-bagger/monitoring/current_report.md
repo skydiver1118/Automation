@@ -1,20 +1,20 @@
 # Multi Bagger Action 10 + Candidates
 
-Recorded: 2026-12-15T10:26:59+00:00
+Recorded: 2026-12-16T21:28:56+00:00
 Research scores, not calibrated fivefold-return probabilities. Each row preserves its own market and source-review dates.
 
 | Tier | Rank | Ticker | Price | Market date | MB screen | E&V screen | Technical | Evidence status |
 |---|---:|---|---:|---|---:|---:|---:|---|
-| action | 1 | ETN | 317.45001220703125 | 2026-12-14 | 74.9 | 60.4 | 31.0 | provisional_with_explicit_gaps |
-| action | 2 | ZETA | 33.279998779296875 | 2026-12-14 | 73.9 | 76.3 | 53.8 | provisional_with_explicit_gaps |
-| action | 3 | HUBB | 423.760009765625 | 2026-12-14 | 70.7 | 61.0 | 38.1 | provisional_with_explicit_gaps |
-| action | 4 | CRMD | 5.659999847412109 | 2026-12-14 | 69.8 | 69.4 | 58.0 | provisional_with_explicit_gaps |
-| action | 5 | VST | 127.5999984741211 | 2026-12-14 | 69.2 | 66.3 | 52.3 | provisional_with_explicit_gaps |
-| action | 6 | AXTI | 32.40999984741211 | 2026-12-14 | 65.5 | 59.3 | 30.4 | provisional_with_explicit_gaps |
-| action | 7 | KTOS | 32.59000015258789 | 2026-12-14 | 62.9 | 47.3 | 52.3 | provisional_with_explicit_gaps |
-| action | 8 | AVAV | 130.22000122070312 | 2026-12-14 | 60.0 | 47.9 | 65.8 | provisional_with_explicit_gaps |
-| action | 9 | EVLV | 5.309999942779541 | 2026-12-14 | 58.8 | 53.0 | 71.6 | provisional_with_explicit_gaps |
-| action | 10 | BKSY | 15.949999809265137 | 2026-12-14 | 58.2 | 49.2 | 23.8 | provisional_with_explicit_gaps |
+| action | 1 | ETN | 315.239990234375 | 2026-12-16 | 74.9 | 60.2 | 28.3 | provisional_with_explicit_gaps |
+| action | 2 | ZETA | 34.31999969482422 | 2026-12-16 | 73.8 | 75.8 | 73.3 | provisional_with_explicit_gaps |
+| action | 3 | HUBB | 420.42999267578125 | 2026-12-16 | 70.8 | 61.2 | 34.0 | provisional_with_explicit_gaps |
+| action | 4 | CRMD | 5.53000020980835 | 2026-12-16 | 69.8 | 69.4 | 54.5 | provisional_with_explicit_gaps |
+| action | 5 | VST | 130.27000427246094 | 2026-12-16 | 69.2 | 66.5 | 53.9 | provisional_with_explicit_gaps |
+| action | 6 | AXTI | 35.2599983215332 | 2026-12-16 | 65.2 | 58.3 | 44.7 | provisional_with_explicit_gaps |
+| action | 7 | KTOS | 31.530000686645508 | 2026-12-16 | 63.1 | 47.9 | 49.8 | provisional_with_explicit_gaps |
+| action | 8 | AVAV | 123.45999908447266 | 2026-12-16 | 60.1 | 48.4 | 63.0 | provisional_with_explicit_gaps |
+| action | 9 | EVLV | 5.420000076293945 | 2026-12-16 | 58.7 | 52.6 | 71.7 | provisional_with_explicit_gaps |
+| action | 10 | BKSY | 15.149999618530273 | 2026-12-16 | 58.3 | 49.9 | 17.6 | provisional_with_explicit_gaps |
 | candidate | 1 | AMPX | 7.269999980926514 | 2026-12-11 | 55.7 | 17.3 | 51.2 | provisional_with_explicit_gaps |
 | candidate | 2 | NBIS | 84.29000091552734 | 2026-12-11 | 54.2 | 54.6 | 25.4 | provisional_with_explicit_gaps |
 | candidate | 3 | RGTI | 10.270000457763672 | 2026-12-11 | 53.3 | 7.5 | 50.8 | provisional_with_explicit_gaps |
