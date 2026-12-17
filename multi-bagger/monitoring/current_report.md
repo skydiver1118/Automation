@@ -1,16 +1,16 @@
 # Multi Bagger Action 10 + Candidates
 
-Recorded: 2026-12-16T21:28:56+00:00
+Recorded: 2026-12-17T18:09:59+00:00
 Research scores, not calibrated fivefold-return probabilities. Each row preserves its own market and source-review dates.
 
 | Tier | Rank | Ticker | Price | Market date | MB screen | E&V screen | Technical | Evidence status |
 |---|---:|---|---:|---|---:|---:|---:|---|
-| action | 1 | ETN | 315.239990234375 | 2026-12-16 | 74.9 | 60.2 | 28.3 | provisional_with_explicit_gaps |
-| action | 2 | ZETA | 34.31999969482422 | 2026-12-16 | 73.8 | 75.8 | 73.3 | provisional_with_explicit_gaps |
+| action | 1 | ETN | 315.239990234375 | 2026-12-16 | 74.8 | 60.0 | 28.2 | provisional_with_explicit_gaps |
+| action | 2 | ZETA | 34.31999969482422 | 2026-12-16 | 73.8 | 75.8 | 73.4 | provisional_with_explicit_gaps |
 | action | 3 | HUBB | 420.42999267578125 | 2026-12-16 | 70.8 | 61.2 | 34.0 | provisional_with_explicit_gaps |
 | action | 4 | CRMD | 5.53000020980835 | 2026-12-16 | 69.8 | 69.4 | 54.5 | provisional_with_explicit_gaps |
 | action | 5 | VST | 130.27000427246094 | 2026-12-16 | 69.2 | 66.5 | 53.9 | provisional_with_explicit_gaps |
-| action | 6 | AXTI | 35.2599983215332 | 2026-12-16 | 65.2 | 58.3 | 44.7 | provisional_with_explicit_gaps |
+| action | 6 | AXTI | 35.2599983215332 | 2026-12-16 | 65.2 | 58.3 | 44.8 | provisional_with_explicit_gaps |
 | action | 7 | KTOS | 31.530000686645508 | 2026-12-16 | 63.1 | 47.9 | 49.8 | provisional_with_explicit_gaps |
 | action | 8 | AVAV | 123.45999908447266 | 2026-12-16 | 60.1 | 48.4 | 63.0 | provisional_with_explicit_gaps |
 | action | 9 | EVLV | 5.420000076293945 | 2026-12-16 | 58.7 | 52.6 | 71.7 | provisional_with_explicit_gaps |
